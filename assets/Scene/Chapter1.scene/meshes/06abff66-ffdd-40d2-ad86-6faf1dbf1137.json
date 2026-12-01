@@ -1,0 +1,1486 @@
+{
+    "meshes": [
+        {
+            "name": "bitcoin_coin_flowalistik026",
+            "id": "06abff66-ffdd-40d2-ad86-6faf1dbf1137",
+            "uniqueId": 1795505675646,
+            "type": "Mesh",
+            "position": [
+                139.098,
+                0.664648,
+                25.9164
+            ],
+            "rotationQuaternion": [
+                0.6532814967161125,
+                0.2705980559872084,
+                -0.2705980441589885,
+                0.653281468160264
+            ],
+            "scaling": [
+                1.0000003094489527,
+                1.0000003094489527,
+                0.5084860000000004
+            ],
+            "localMatrix": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1
+            ],
+            "isEnabled": true,
+            "isVisible": true,
+            "infiniteDistance": false,
+            "pickable": true,
+            "receiveShadows": true,
+            "billboardMode": 0,
+            "visibility": 1,
+            "alwaysSelectAsActiveMesh": false,
+            "checkCollisions": false,
+            "ellipsoid": [
+                0.5,
+                1,
+                0.5
+            ],
+            "ellipsoidOffset": [
+                0,
+                0,
+                0
+            ],
+            "doNotSyncBoundingInfo": false,
+            "isBlocker": false,
+            "sideOrientation": 1,
+            "isUnIndexed": false,
+            "geometryUniqueId": 1795505675715,
+            "geometryId": "eec9b7db-d98c-4627-a329-01e887deac89",
+            "subMeshes": null,
+            "materialUniqueId": 1795367630546,
+            "materialId": "91a0ebd4-169b-4559-90e0-46d9b777c202",
+            "metadata": {
+                "parentId": 1795505675661
+            },
+            "instances": [
+                {
+                    "name": "bitcoin_coin_flowalistik026 (Mesh Instance)",
+                    "id": "21248669-25e0-4a20-a992-e18d69c3dfe4",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -81.36175447408587,
+                        146.77838147670008,
+                        312.00012099065225
+                    ],
+                    "scaling": [
+                        1.0000003094489522,
+                        1.0000003094489531,
+                        0.5084860000000004
+                    ],
+                    "rotationQuaternion": [
+                        0.05047708358645375,
+                        0.5776638271617649,
+                        0.1484465281343181,
+                        0.8010744004811887
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene1/HoldChargeOrb.ts",
+                                "_id": "de80f990-29f6-48e8-8f5f-510f1ff62570",
+                                "debugOnly": false
+                            }
+                        ],
+                        "parentId": 1795505675661
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795837439179,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "bitcoin_coin_flowalistik026 (Mesh Instance)",
+                    "id": "275c95af-d654-4cba-8649-29c815d2684e",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -40.61616019647224,
+                        147.02200811772371,
+                        194.9272818883902
+                    ],
+                    "scaling": [
+                        1.0000003094489522,
+                        1,
+                        0.5084860000000004
+                    ],
+                    "rotationQuaternion": [
+                        -0.03295709468787503,
+                        0.8755560424658156,
+                        0.058506279397924736,
+                        0.4784270703904047
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene1/HoldChargeOrb.ts",
+                                "_id": "64a3a96e-d34c-4d73-887f-bb5da529f16a",
+                                "debugOnly": false
+                            }
+                        ],
+                        "parentId": 1795505675661
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795837638810,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "bitcoin_coin_flowalistik026 (Mesh Instance)",
+                    "id": "1a6b090a-9e43-4b81-a0cb-9d28f77e01ff",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -130.30927197689215,
+                        214.5209566988258,
+                        151.7901661818304
+                    ],
+                    "scaling": [
+                        1.0000003094489522,
+                        1.0000003094489531,
+                        0.5084860000000004
+                    ],
+                    "rotationQuaternion": [
+                        0.05047708358645375,
+                        0.5776638271617649,
+                        0.1484465281343181,
+                        0.8010744004811887
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene1/HoldChargeOrb.ts",
+                                "_id": "de80f990-29f6-48e8-8f5f-510f1ff62570",
+                                "debugOnly": false
+                            }
+                        ],
+                        "parentId": 1795505675661
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1796105472295,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "bitcoin_coin_flowalistik026 (Mesh Instance)",
+                    "id": "f9186b4b-44ae-4107-9d2f-6e7edcd9dccf",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -95.26831113845272,
+                        274.2112093189284,
+                        34.648163185081444
+                    ],
+                    "scaling": [
+                        1.0000003094489522,
+                        1.0000003094489531,
+                        0.5084860000000004
+                    ],
+                    "rotationQuaternion": [
+                        0.05047708358645375,
+                        0.5776638271617649,
+                        0.1484465281343181,
+                        0.8010744004811887
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene1/HoldChargeOrb.ts",
+                                "_id": "de80f990-29f6-48e8-8f5f-510f1ff62570",
+                                "debugOnly": false
+                            }
+                        ],
+                        "parentId": 1795505675661
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1796105488080,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "bitcoin_coin_flowalistik026 (Mesh Instance)",
+                    "id": "dad7603f-3e24-4240-80c1-ad53fa4f43d9",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -44.847075539589255,
+                        70.06579192821317,
+                        -53.648836362454574
+                    ],
+                    "scaling": [
+                        1.0000003094489522,
+                        1.0000003094489531,
+                        0.5084860000000004
+                    ],
+                    "rotationQuaternion": [
+                        0.05047708358645375,
+                        0.5776638271617649,
+                        0.1484465281343181,
+                        0.8010744004811887
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene1/HoldChargeOrb.ts",
+                                "_id": "de80f990-29f6-48e8-8f5f-510f1ff62570",
+                                "debugOnly": false
+                            }
+                        ],
+                        "parentId": 1795505675661
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1796105491814,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "bitcoin_coin_flowalistik026 (Mesh Instance)",
+                    "id": "aed7a561-bcc0-4797-adb1-6dd0d560603f",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        586.365144585406,
+                        274.05020466246634,
+                        212.72485243370522
+                    ],
+                    "scaling": [
+                        1.0000003094489522,
+                        1.0000003094489531,
+                        0.5084860000000004
+                    ],
+                    "rotationQuaternion": [
+                        0.05047708358645375,
+                        0.5776638271617649,
+                        0.1484465281343181,
+                        0.8010744004811887
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene1/HoldChargeOrb.ts",
+                                "_id": "de80f990-29f6-48e8-8f5f-510f1ff62570",
+                                "debugOnly": false
+                            }
+                        ],
+                        "parentId": 1795505675661
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1796105499287,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "bitcoin_coin_flowalistik026 (Mesh Instance)",
+                    "id": "0625f62d-eda8-4e2f-b0a1-200aad0f696d",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -66.74981775055876,
+                        175.37909680327638,
+                        -19.896031220005227
+                    ],
+                    "scaling": [
+                        1.0000003094489522,
+                        1.0000003094489531,
+                        0.5084860000000004
+                    ],
+                    "rotationQuaternion": [
+                        0.05047708358645375,
+                        0.5776638271617649,
+                        0.1484465281343181,
+                        0.8010744004811887
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene1/HoldChargeOrb.ts",
+                                "_id": "de80f990-29f6-48e8-8f5f-510f1ff62570",
+                                "debugOnly": false
+                            }
+                        ],
+                        "parentId": 1795505675661
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1796105510997,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "bitcoin_coin_flowalistik026 (Mesh Instance)",
+                    "id": "05eb841c-595e-4cd7-a28f-21fb7ef220fc",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -137.78597889774602,
+                        72.49128156499367,
+                        212.56416195113934
+                    ],
+                    "scaling": [
+                        1.0000003094489522,
+                        1.0000003094489531,
+                        0.5084860000000004
+                    ],
+                    "rotationQuaternion": [
+                        0.05047708358645375,
+                        0.5776638271617649,
+                        0.1484465281343181,
+                        0.8010744004811887
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene1/HoldChargeOrb.ts",
+                                "_id": "de80f990-29f6-48e8-8f5f-510f1ff62570",
+                                "debugOnly": false
+                            }
+                        ],
+                        "parentId": 1795505675661
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1796105514655,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "bitcoin_coin_flowalistik026 (Mesh Instance)",
+                    "id": "d5506f2d-f0ef-45c7-a7fd-7f4f3c6ea106",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -160.00528040758508,
+                        260.76744196088976,
+                        224.26772340394314
+                    ],
+                    "scaling": [
+                        1.0000003094489522,
+                        1.0000003094489531,
+                        0.5084860000000004
+                    ],
+                    "rotationQuaternion": [
+                        0.05047708358645375,
+                        0.5776638271617649,
+                        0.1484465281343181,
+                        0.8010744004811887
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene1/HoldChargeOrb.ts",
+                                "_id": "de80f990-29f6-48e8-8f5f-510f1ff62570",
+                                "debugOnly": false
+                            }
+                        ],
+                        "parentId": 1795505675661
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1796105519118,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "bitcoin_coin_flowalistik026 (Mesh Instance)",
+                    "id": "74f129ad-0a97-41d9-af0e-535eb476af55",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        84.87306583476821,
+                        253.01483540060772,
+                        77.64849699466987
+                    ],
+                    "scaling": [
+                        1.0000003094489522,
+                        1.0000003094489531,
+                        0.5084860000000004
+                    ],
+                    "rotationQuaternion": [
+                        0.05047708358645375,
+                        0.5776638271617649,
+                        0.1484465281343181,
+                        0.8010744004811887
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene1/HoldChargeOrb.ts",
+                                "_id": "de80f990-29f6-48e8-8f5f-510f1ff62570",
+                                "debugOnly": false
+                            }
+                        ],
+                        "parentId": 1795505675661
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1796105523560,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "bitcoin_coin_flowalistik026 (Mesh Instance)",
+                    "id": "2241fbb7-4735-465c-a7fa-1cba5bbd6b09",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        223.0015649251245,
+                        78.5316971207933,
+                        -270.717911657976
+                    ],
+                    "scaling": [
+                        1.0000003094489522,
+                        1.0000003094489531,
+                        0.5084860000000004
+                    ],
+                    "rotationQuaternion": [
+                        0.05047708358645375,
+                        0.5776638271617649,
+                        0.1484465281343181,
+                        0.8010744004811887
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene1/HoldChargeOrb.ts",
+                                "_id": "de80f990-29f6-48e8-8f5f-510f1ff62570",
+                                "debugOnly": false
+                            }
+                        ],
+                        "parentId": 1795505675661
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1796105539272,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "bitcoin_coin_flowalistik026 (Mesh Instance)",
+                    "id": "e1d351c1-de98-4bcd-9a1b-cdf602ec4040",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        399.5504772405948,
+                        258.6221342513599,
+                        -156.19537886541517
+                    ],
+                    "scaling": [
+                        1.0000003094489522,
+                        1.0000003094489531,
+                        0.5084860000000004
+                    ],
+                    "rotationQuaternion": [
+                        0.05047708358645375,
+                        0.5776638271617649,
+                        0.1484465281343181,
+                        0.8010744004811887
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene1/HoldChargeOrb.ts",
+                                "_id": "de80f990-29f6-48e8-8f5f-510f1ff62570",
+                                "debugOnly": false
+                            }
+                        ],
+                        "parentId": 1795505675661
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1796105545061,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "bitcoin_coin_flowalistik026 (Mesh Instance)",
+                    "id": "2fdeb892-6dfb-4d82-8b1c-f02c1cb38308",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        242.5178165728413,
+                        48.30877345408291,
+                        352.9409760080904
+                    ],
+                    "scaling": [
+                        1.0000003094489522,
+                        1.0000003094489531,
+                        0.5084860000000004
+                    ],
+                    "rotationQuaternion": [
+                        0.05047708358645375,
+                        0.5776638271617649,
+                        0.1484465281343181,
+                        0.8010744004811887
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene1/HoldChargeOrb.ts",
+                                "_id": "de80f990-29f6-48e8-8f5f-510f1ff62570",
+                                "debugOnly": false
+                            }
+                        ],
+                        "parentId": 1795505675661
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1796105549702,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "bitcoin_coin_flowalistik026 (Mesh Instance)",
+                    "id": "c673b401-c3f2-49b8-8ae7-39557297a273",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        238.0070444036137,
+                        344.1420778159205,
+                        284.0283169919461
+                    ],
+                    "scaling": [
+                        1.0000003094489522,
+                        1.0000003094489531,
+                        0.5084860000000004
+                    ],
+                    "rotationQuaternion": [
+                        0.05047708358645375,
+                        0.5776638271617649,
+                        0.1484465281343181,
+                        0.8010744004811887
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene1/HoldChargeOrb.ts",
+                                "_id": "de80f990-29f6-48e8-8f5f-510f1ff62570",
+                                "debugOnly": false
+                            }
+                        ],
+                        "parentId": 1795505675661
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1796105555163,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "bitcoin_coin_flowalistik026 (Mesh Instance)",
+                    "id": "5ad2ea75-f795-4fed-8750-ddc282986a83",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        306.40795799477485,
+                        42.604330988154004,
+                        171.05205091030143
+                    ],
+                    "scaling": [
+                        1.0000003094489522,
+                        1.0000003094489531,
+                        0.5084860000000004
+                    ],
+                    "rotationQuaternion": [
+                        0.05047708358645375,
+                        0.5776638271617649,
+                        0.1484465281343181,
+                        0.8010744004811887
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene1/HoldChargeOrb.ts",
+                                "_id": "de80f990-29f6-48e8-8f5f-510f1ff62570",
+                                "debugOnly": false
+                            }
+                        ],
+                        "parentId": 1795505675661
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1796105559386,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "bitcoin_coin_flowalistik026 (Mesh Instance)",
+                    "id": "2eb9b5e6-b4a5-4292-8d7d-6ff4bd2c6c0c",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        306.40795799477485,
+                        42.604330988154004,
+                        171.05205091030143
+                    ],
+                    "scaling": [
+                        1.0000003094489522,
+                        1.0000003094489531,
+                        0.5084860000000004
+                    ],
+                    "rotationQuaternion": [
+                        0.05047708358645375,
+                        0.5776638271617649,
+                        0.1484465281343181,
+                        0.8010744004811887
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene1/HoldChargeOrb.ts",
+                                "_id": "de80f990-29f6-48e8-8f5f-510f1ff62570",
+                                "debugOnly": false
+                            }
+                        ],
+                        "parentId": 1795505675661
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1796105563171,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "bitcoin_coin_flowalistik026 (Mesh Instance)",
+                    "id": "e8a660e5-d74c-4edf-b02b-48e0ea5356d1",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -105.3867238123644,
+                        346.8357052551801,
+                        43.60694127236815
+                    ],
+                    "scaling": [
+                        1.0000003094489522,
+                        1.0000003094489531,
+                        0.5084860000000004
+                    ],
+                    "rotationQuaternion": [
+                        0.05047708358645375,
+                        0.5776638271617649,
+                        0.1484465281343181,
+                        0.8010744004811887
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene1/HoldChargeOrb.ts",
+                                "_id": "de80f990-29f6-48e8-8f5f-510f1ff62570",
+                                "debugOnly": false
+                            }
+                        ],
+                        "parentId": 1795505675661
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1796105625400,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "bitcoin_coin_flowalistik026 (Mesh Instance)",
+                    "id": "310607ac-5c20-42de-b6e5-5d5a2e8a1cb1",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -49.74392165526406,
+                        221.87170112012075,
+                        -81.59619769511178
+                    ],
+                    "scaling": [
+                        1.0000003094489522,
+                        1.0000003094489531,
+                        0.5084860000000004
+                    ],
+                    "rotationQuaternion": [
+                        0.05047708358645375,
+                        0.5776638271617649,
+                        0.1484465281343181,
+                        0.8010744004811887
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene1/HoldChargeOrb.ts",
+                                "_id": "de80f990-29f6-48e8-8f5f-510f1ff62570",
+                                "debugOnly": false
+                            }
+                        ],
+                        "parentId": 1795505675661
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1796105628734,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "bitcoin_coin_flowalistik026 (Mesh Instance)",
+                    "id": "51ba71c2-31b0-47f6-b93f-b045d18dcb6f",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        0.41774823597448396,
+                        322.3279797910331,
+                        -259.45988618596283
+                    ],
+                    "scaling": [
+                        1.0000003094489522,
+                        1.0000003094489531,
+                        0.5084860000000004
+                    ],
+                    "rotationQuaternion": [
+                        0.05047708358645375,
+                        0.5776638271617649,
+                        0.1484465281343181,
+                        0.8010744004811887
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene1/HoldChargeOrb.ts",
+                                "_id": "de80f990-29f6-48e8-8f5f-510f1ff62570",
+                                "debugOnly": false
+                            }
+                        ],
+                        "parentId": 1795505675661
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1796105651479,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "bitcoin_coin_flowalistik026 (Mesh Instance)",
+                    "id": "0c33aa80-1c54-41e4-8926-9c141c4c9338",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        124.89233661443622,
+                        269.081427360438,
+                        -222.67496353597224
+                    ],
+                    "scaling": [
+                        1.0000003094489522,
+                        1.0000003094489531,
+                        0.5084860000000004
+                    ],
+                    "rotationQuaternion": [
+                        0.05047708358645375,
+                        0.5776638271617649,
+                        0.1484465281343181,
+                        0.8010744004811887
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene1/HoldChargeOrb.ts",
+                                "_id": "de80f990-29f6-48e8-8f5f-510f1ff62570",
+                                "debugOnly": false
+                            }
+                        ],
+                        "parentId": 1795505675661
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1796105660353,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "bitcoin_coin_flowalistik026 (Mesh Instance)",
+                    "id": "2ce0f81e-8aef-4fc6-b325-a1f57ee2aee9",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        83.15859592854477,
+                        178.50185480475375,
+                        -77.76592353345418
+                    ],
+                    "scaling": [
+                        1.0000003094489522,
+                        1.0000003094489531,
+                        0.5084860000000004
+                    ],
+                    "rotationQuaternion": [
+                        0.05047708358645375,
+                        0.5776638271617649,
+                        0.1484465281343181,
+                        0.8010744004811887
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene1/HoldChargeOrb.ts",
+                                "_id": "de80f990-29f6-48e8-8f5f-510f1ff62570",
+                                "debugOnly": false
+                            }
+                        ],
+                        "parentId": 1795505675661
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1796105669575,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "bitcoin_coin_flowalistik026 (Mesh Instance)",
+                    "id": "7046f3aa-4d88-4e4c-9a84-44558718d171",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        141.40117208114054,
+                        127.40943657342658,
+                        -230.87705204233777
+                    ],
+                    "scaling": [
+                        1.0000003094489522,
+                        1.0000003094489531,
+                        0.5084860000000004
+                    ],
+                    "rotationQuaternion": [
+                        0.05047708358645375,
+                        0.5776638271617649,
+                        0.1484465281343181,
+                        0.8010744004811887
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene1/HoldChargeOrb.ts",
+                                "_id": "de80f990-29f6-48e8-8f5f-510f1ff62570",
+                                "debugOnly": false
+                            }
+                        ],
+                        "parentId": 1795505675661
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1796105674125,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "bitcoin_coin_flowalistik026 (Mesh Instance)",
+                    "id": "a39d0aa1-1cc6-40d9-8e78-d8a45608d665",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -87.72044382594598,
+                        203.78797325159184,
+                        -278.64146437707893
+                    ],
+                    "scaling": [
+                        1.0000003094489522,
+                        1.0000003094489531,
+                        0.5084860000000004
+                    ],
+                    "rotationQuaternion": [
+                        0.05047708358645375,
+                        0.5776638271617649,
+                        0.1484465281343181,
+                        0.8010744004811887
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene1/HoldChargeOrb.ts",
+                                "_id": "de80f990-29f6-48e8-8f5f-510f1ff62570",
+                                "debugOnly": false
+                            }
+                        ],
+                        "parentId": 1795505675661
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1796105676652,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "bitcoin_coin_flowalistik026 (Mesh Instance)",
+                    "id": "c516c965-f58c-4d14-8f28-3802239a3b00",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        350.16178446604187,
+                        160.81012474829973,
+                        740.5980512147554
+                    ],
+                    "scaling": [
+                        1.0000003094489522,
+                        1.0000003094489531,
+                        0.5084860000000004
+                    ],
+                    "rotationQuaternion": [
+                        0.05047708358645375,
+                        0.5776638271617649,
+                        0.1484465281343181,
+                        0.8010744004811887
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene1/HoldChargeOrb.ts",
+                                "_id": "de80f990-29f6-48e8-8f5f-510f1ff62570",
+                                "debugOnly": false
+                            }
+                        ],
+                        "parentId": 1795505675661
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1796105679838,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "bitcoin_coin_flowalistik026 (Mesh Instance)",
+                    "id": "10e2fb52-ee74-4d31-9c96-bfb717ff883f",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        350.16178446604187,
+                        160.81012474829973,
+                        740.5980512147554
+                    ],
+                    "scaling": [
+                        1.0000003094489522,
+                        1.0000003094489531,
+                        0.5084860000000004
+                    ],
+                    "rotationQuaternion": [
+                        0.05047708358645375,
+                        0.5776638271617649,
+                        0.1484465281343181,
+                        0.8010744004811887
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene1/HoldChargeOrb.ts",
+                                "_id": "de80f990-29f6-48e8-8f5f-510f1ff62570",
+                                "debugOnly": false
+                            }
+                        ],
+                        "parentId": 1795505675661
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1796105683351,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "bitcoin_coin_flowalistik026 (Mesh Instance)",
+                    "id": "bb1a70b1-9390-4464-b1e7-9b75826fdbe4",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -75.62633664709055,
+                        271.98858282392973,
+                        -299.9308868291003
+                    ],
+                    "scaling": [
+                        1.0000003094489522,
+                        1.0000003094489531,
+                        0.5084860000000004
+                    ],
+                    "rotationQuaternion": [
+                        0.05047708358645375,
+                        0.5776638271617649,
+                        0.1484465281343181,
+                        0.8010744004811887
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene1/HoldChargeOrb.ts",
+                                "_id": "de80f990-29f6-48e8-8f5f-510f1ff62570",
+                                "debugOnly": false
+                            }
+                        ],
+                        "parentId": 1795505675661
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1796105706577,
+                    "billboardMode": 0
+                }
+            ],
+            "animations": [],
+            "ranges": [],
+            "layerMask": 268435455,
+            "alphaIndex": 1.7976931348623157e+308,
+            "hasVertexAlpha": false,
+            "overlayAlpha": 1,
+            "overlayColor": [
+                0,
+                0,
+                0
+            ],
+            "applyFog": true,
+            "delayLoadingFile": "assets/Scene/Chapter1.scene/geometries/eec9b7db-d98c-4627-a329-01e887deac89.babylonbinarymeshdata",
+            "boundingBoxMaximum": [
+                17.21940040588379,
+                17.45789909362793,
+                2.1722700595855713
+            ],
+            "boundingBoxMinimum": [
+                -17.778099060058594,
+                -17.5408992767334,
+                -2.1722700595855713
+            ],
+            "_binaryInfo": {
+                "positionsAttrDesc": {
+                    "count": 25152,
+                    "stride": 3,
+                    "offset": 0,
+                    "dataType": 1
+                },
+                "normalsAttrDesc": {
+                    "count": 25152,
+                    "stride": 3,
+                    "offset": 100608,
+                    "dataType": 1
+                },
+                "indicesAttrDesc": {
+                    "count": 37164,
+                    "stride": 1,
+                    "offset": 201216,
+                    "dataType": 0
+                },
+                "subMeshesAttrDesc": {
+                    "count": 1,
+                    "stride": 5,
+                    "offset": 349872,
+                    "dataType": 0
+                }
+            },
+            "positions": null,
+            "normals": null,
+            "indices": null
+        }
+    ],
+    "transformNodes": [],
+    "cameras": [],
+    "lights": [],
+    "materials": [
+        {
+            "tags": null,
+            "directIntensity": 1,
+            "emissiveIntensity": 1,
+            "environmentIntensity": 1,
+            "specularIntensity": 1,
+            "disableBumpMap": false,
+            "ambientTextureStrength": 1,
+            "ambientTextureImpactOnAnalyticalLights": 0,
+            "metallicF0Factor": 1,
+            "metallicReflectanceColor": [
+                1,
+                1,
+                1
+            ],
+            "useOnlyMetallicFromMetallicReflectanceTexture": false,
+            "ambient": [
+                0,
+                0,
+                0
+            ],
+            "albedo": [
+                1,
+                0.82,
+                0.2
+            ],
+            "baseWeight": 1,
+            "reflectivity": [
+                1,
+                1,
+                1
+            ],
+            "reflection": [
+                1,
+                1,
+                1
+            ],
+            "emissive": [
+                0.8,
+                0.55,
+                0
+            ],
+            "microSurface": 1,
+            "useLightmapAsShadowmap": false,
+            "useAlphaFromAlbedoTexture": false,
+            "forceAlphaTest": false,
+            "alphaCutOff": 0.4,
+            "useSpecularOverAlpha": true,
+            "useMicroSurfaceFromReflectivityMapAlpha": false,
+            "useRoughnessFromMetallicTextureAlpha": true,
+            "useRoughnessFromMetallicTextureGreen": false,
+            "useMetallnessFromMetallicTextureBlue": false,
+            "useAmbientOcclusionFromMetallicTextureRed": false,
+            "useAmbientInGrayScale": false,
+            "useAutoMicroSurfaceFromReflectivityMap": false,
+            "usePhysicalLightFalloff": true,
+            "useGLTFLightFalloff": false,
+            "useRadianceOverAlpha": true,
+            "useObjectSpaceNormalMap": false,
+            "useParallax": false,
+            "useParallaxOcclusion": false,
+            "parallaxScaleBias": 0.05,
+            "disableLighting": false,
+            "forceIrradianceInFragment": false,
+            "maxSimultaneousLights": 8,
+            "invertNormalMapX": false,
+            "invertNormalMapY": false,
+            "twoSidedLighting": false,
+            "useAlphaFresnel": false,
+            "useLinearAlphaFresnel": false,
+            "forceNormalForward": false,
+            "enableSpecularAntiAliasing": false,
+            "useHorizonOcclusion": true,
+            "useRadianceOcclusion": true,
+            "unlit": false,
+            "applyDecalMapAfterDetailMap": false,
+            "_imageProcessingConfiguration": {
+                "tags": null,
+                "colorCurves": {
+                    "tags": null,
+                    "_globalHue": 30,
+                    "_globalDensity": 0,
+                    "_globalSaturation": 0,
+                    "_globalExposure": 0,
+                    "_highlightsHue": 30,
+                    "_highlightsDensity": 0,
+                    "_highlightsSaturation": 0,
+                    "_highlightsExposure": 0,
+                    "_midtonesHue": 30,
+                    "_midtonesDensity": 0,
+                    "_midtonesSaturation": 0,
+                    "_midtonesExposure": 0
+                },
+                "_colorCurvesEnabled": false,
+                "_colorGradingEnabled": false,
+                "_colorGradingWithGreenDepth": true,
+                "_colorGradingBGR": true,
+                "_exposure": 1,
+                "_toneMappingEnabled": false,
+                "_toneMappingType": 0,
+                "_contrast": 1,
+                "_whiteBalanceEnabled": false,
+                "_temperature": 6500,
+                "_tint": 0,
+                "vignetteStretch": 0,
+                "vignetteCenterX": 0,
+                "vignetteCenterY": 0,
+                "vignetteWeight": 1.5,
+                "vignetteColor": [
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                "vignetteCameraFov": 0.5,
+                "_vignetteBlendMode": 0,
+                "_vignetteEnabled": false,
+                "_ditheringEnabled": false,
+                "_ditheringIntensity": 0.00392156862745098,
+                "_skipFinalColorClamp": false,
+                "_applyByPostProcess": false,
+                "_isEnabled": true,
+                "outputTextureWidth": 0,
+                "outputTextureHeight": 0
+            },
+            "pointsCloud": false,
+            "fillMode": 0,
+            "id": "91a0ebd4-169b-4559-90e0-46d9b777c202",
+            "name": "greedOrb",
+            "checkReadyOnEveryCall": false,
+            "checkReadyOnlyOnce": false,
+            "state": "",
+            "alpha": 1,
+            "backFaceCulling": false,
+            "textureRepetitionMode": 0,
+            "textureRepetitionHexTilingParams": [
+                1,
+                0.6,
+                7,
+                0.5
+            ],
+            "cullBackFaces": true,
+            "_alphaMode": [
+                2
+            ],
+            "_needDepthPrePass": false,
+            "disableDepthWrite": false,
+            "disableColorWrite": false,
+            "forceDepthWrite": false,
+            "depthFunction": 0,
+            "separateCullingPass": false,
+            "fogEnabled": true,
+            "pointSize": 1,
+            "zOffset": 0,
+            "zOffsetUnits": 0,
+            "_isVertexOutputInvariant": false,
+            "stencil": {
+                "tags": null,
+                "func": 519,
+                "backFunc": 519,
+                "funcRef": 1,
+                "funcMask": 255,
+                "opStencilFail": 7680,
+                "opDepthFail": 7680,
+                "opStencilDepthPass": 7681,
+                "backOpStencilFail": 7680,
+                "backOpDepthFail": 7680,
+                "backOpStencilDepthPass": 7681,
+                "mask": 255,
+                "enabled": false
+            },
+            "uniqueId": 1795367630546,
+            "plugins": {
+                "PBRBRDFConfiguration": {
+                    "tags": null,
+                    "useEnergyConservation": true,
+                    "useSmithVisibilityHeightCorrelated": true,
+                    "useSphericalHarmonics": true,
+                    "useSpecularGlossinessInputEnergyConservation": true,
+                    "mixIblRadianceWithIrradiance": true,
+                    "useLegacySpecularEnergyConservation": true,
+                    "baseDiffuseModel": 0,
+                    "dielectricSpecularModel": 0,
+                    "conductorSpecularModel": 0,
+                    "name": "PBRBRDF",
+                    "priority": 90,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                },
+                "PBRClearCoatConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "indexOfRefraction": 1.5,
+                    "useRoughnessFromMainTexture": true,
+                    "remapF0OnInterfaceChange": true,
+                    "isTintEnabled": false,
+                    "intensity": 1,
+                    "roughness": 0,
+                    "tintColor": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "tintColorAtDistance": 1,
+                    "tintThickness": 1,
+                    "name": "PBRClearCoat",
+                    "priority": 100,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                },
+                "PBRIridescenceConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "intensity": 1,
+                    "minimumThickness": 100,
+                    "maximumThickness": 400,
+                    "indexOfRefraction": 1.3,
+                    "name": "PBRIridescence",
+                    "priority": 110,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                },
+                "PBRAnisotropicConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "legacy": false,
+                    "intensity": 1,
+                    "direction": [
+                        1,
+                        0
+                    ],
+                    "name": "PBRAnisotropic",
+                    "priority": 110,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                },
+                "PBRSheenConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "linkSheenWithAlbedo": false,
+                    "useRoughnessFromMainTexture": true,
+                    "albedoScaling": false,
+                    "intensity": 1,
+                    "color": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "name": "Sheen",
+                    "priority": 120,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                },
+                "PBRSubSurfaceConfiguration": {
+                    "tags": null,
+                    "isRefractionEnabled": false,
+                    "isTranslucencyEnabled": false,
+                    "isDispersionEnabled": false,
+                    "isScatteringEnabled": false,
+                    "useAlbedoToTintRefraction": false,
+                    "useAlbedoToTintTranslucency": false,
+                    "indexOfRefraction": 1.5,
+                    "invertRefractionY": false,
+                    "linkRefractionWithTransparency": false,
+                    "useMaskFromThicknessTexture": false,
+                    "useGltfStyleTextures": true,
+                    "_scatteringDiffusionProfileIndex": 0,
+                    "refractionIntensity": 1,
+                    "translucencyIntensity": 1,
+                    "_volumeIndexOfRefraction": -1,
+                    "minimumThickness": 0,
+                    "maximumThickness": 1,
+                    "useThicknessAsDepth": false,
+                    "tintColor": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "tintColorAtDistance": 1,
+                    "dispersion": 0,
+                    "diffusionDistance": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "applyAlbedoAfterSubSurface": false,
+                    "legacyTranslucency": false,
+                    "name": "PBRSubSurface",
+                    "priority": 130,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": true
+                },
+                "DetailMapConfiguration": {
+                    "tags": null,
+                    "normalBlendMethod": 0,
+                    "isEnabled": false,
+                    "diffuseBlendLevel": 1,
+                    "roughnessBlendLevel": 1,
+                    "bumpLevel": 1,
+                    "name": "DetailMap",
+                    "priority": 140,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                }
+            },
+            "customType": "BABYLON.PBRMaterial"
+        }
+    ],
+    "geometries": {
+        "boxes": [],
+        "spheres": [],
+        "cylinders": [],
+        "toruses": [],
+        "grounds": [],
+        "planes": [],
+        "torusKnots": [],
+        "vertexData": []
+    },
+    "metadata": {
+        "parentId": 1795505675661
+    },
+    "basePoseMatrix": [
+        0.7071065623731622,
+        0.707106562373162,
+        -7.719446819475928e-17,
+        0,
+        3.090861857527489e-8,
+        -3.0908618339761094e-8,
+        -1.9666224832148729,
+        0,
+        -0.7071065623731614,
+        0.7071065623731612,
+        -8.596382339351665e-8,
+        0,
+        -80.03145212043766,
+        -116.68276510552654,
+        1.3071139280966422,
+        1
+    ]
+}

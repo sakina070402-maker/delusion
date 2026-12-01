@@ -1,0 +1,99 @@
+{
+    "tags": null,
+    "ellipsoid": [
+        0.5,
+        1,
+        0.5
+    ],
+    "ellipsoidOffset": [
+        0,
+        0,
+        0
+    ],
+    "checkCollisions": false,
+    "applyGravity": false,
+    "updateUpVectorFromRotation": false,
+    "rotation": [
+        0.1265985171107783,
+        -0.7853981633975674,
+        -1.4745192577984376e-14
+    ],
+    "speed": 200,
+    "inertia": 0.9,
+    "mode": 0,
+    "position": [
+        12.397663395227669,
+        39.31789396590713,
+        7.348623815360083
+    ],
+    "upVector": [
+        -0.08927973944634265,
+        0.9919971049598816,
+        0.08927973944634225
+    ],
+    "fov": 0.8,
+    "projectionPlaneTilt": 0,
+    "minZ": 1,
+    "maxZ": 1500000,
+    "layerMask": 268435455,
+    "fovMode": 0,
+    "cameraRigMode": 0,
+    "ignoreCameraMaxZ": false,
+    "name": "New Free Camera",
+    "id": "b8daccb0-3ba8-4580-a6f4-a193518a6b0c",
+    "state": "",
+    "metadata": {
+        "sensorSize": 36,
+        "focalLength": 42.574003560703986,
+        "scripts": [
+            {
+                "enabled": true,
+                "key": "scripts/FPSController.ts",
+                "_id": "d6cccde8-05a7-4f77-8a53-a32a159c8c11",
+                "debugOnly": false
+            }
+        ]
+    },
+    "uniqueId": 1795503455830,
+    "type": "UniversalCamera",
+    "inputsmgr": {
+        "FreeCameraKeyboardMoveInput": {
+            "tags": null,
+            "keysUp": [
+                38
+            ],
+            "keysUpward": [
+                33
+            ],
+            "keysDown": [
+                40
+            ],
+            "keysDownward": [
+                34
+            ],
+            "keysLeft": [
+                37
+            ],
+            "keysRight": [
+                39
+            ],
+            "rotationSpeed": 0.5,
+            "keysRotateLeft": [],
+            "keysRotateRight": [],
+            "keysRotateUp": [],
+            "keysRotateDown": []
+        },
+        "FreeCameraMouseInput": {
+            "tags": null,
+            "buttons": [
+                0,
+                1,
+                2
+            ],
+            "angularSensibility": 2000
+        }
+    },
+    "animations": [],
+    "ranges": [],
+    "isEnabled": true
+}

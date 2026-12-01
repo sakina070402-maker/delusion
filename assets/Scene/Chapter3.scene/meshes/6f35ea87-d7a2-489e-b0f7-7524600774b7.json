@@ -1,0 +1,1297 @@
+{
+    "meshes": [
+        {
+            "name": "debris_dest_tiles02.002",
+            "id": "6f35ea87-d7a2-489e-b0f7-7524600774b7",
+            "uniqueId": 1795509351130,
+            "type": "Mesh",
+            "position": [
+                -251.46545818326402,
+                -0.07694989192952306,
+                -80.7822651300816
+            ],
+            "rotation": [
+                0,
+                0,
+                0
+            ],
+            "scaling": [
+                37.12088844772078,
+                37.12088844772078,
+                37.12088844772078
+            ],
+            "localMatrix": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1
+            ],
+            "isEnabled": true,
+            "isVisible": true,
+            "infiniteDistance": false,
+            "pickable": true,
+            "receiveShadows": true,
+            "billboardMode": 0,
+            "visibility": 1,
+            "alwaysSelectAsActiveMesh": false,
+            "checkCollisions": false,
+            "ellipsoid": [
+                0.5,
+                1,
+                0.5
+            ],
+            "ellipsoidOffset": [
+                0,
+                0,
+                0
+            ],
+            "doNotSyncBoundingInfo": false,
+            "isBlocker": false,
+            "sideOrientation": 1,
+            "isUnIndexed": false,
+            "geometryUniqueId": 1795509351131,
+            "geometryId": "ca529302-503d-4096-8c04-45e4f84e212e",
+            "subMeshes": null,
+            "materialUniqueId": 1795509594230,
+            "materialId": "53bec8be-4dc6-413f-b2c5-c0cc2d6c6d8c",
+            "metadata": {},
+            "instances": [
+                {
+                    "name": "debris_dest_tiles02.002 (Instanced Mesh)",
+                    "id": "8f02540a-5823-4a2b-b302-6d7d5c3ae3f1",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -137.2895106525536,
+                        -0.07694989192952306,
+                        41.21371052441168
+                    ],
+                    "scaling": [
+                        37.12088844772078,
+                        37.12088844772078,
+                        37.12088844772078
+                    ],
+                    "rotation": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "metadata": {},
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795509929786,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "debris_dest_tiles02.002 (Instanced Mesh)",
+                    "id": "e2fa5228-829c-41c5-91b4-bf5929239970",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -251.46545818326402,
+                        -0.07694989192952306,
+                        41.21371052441168
+                    ],
+                    "scaling": [
+                        37.12088844772078,
+                        37.12088844772078,
+                        37.12088844772078
+                    ],
+                    "rotation": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "metadata": {},
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795509943529,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "debris_dest_tiles02.002 (Instanced Mesh)",
+                    "id": "3ddb1e02-e87b-4d13-a0f2-8829c06356bf",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -90.81573823222993,
+                        -0.07694989192952306,
+                        -181.51107919996196
+                    ],
+                    "scaling": [
+                        37.120888447720915,
+                        37.12088844772078,
+                        37.120888447720915
+                    ],
+                    "rotation": [
+                        0,
+                        1.1345468285232831,
+                        0
+                    ],
+                    "metadata": {},
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795509976747,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "debris_dest_tiles02.002 (Instanced Mesh)",
+                    "id": "af2497a4-f377-4858-9e72-0a734068c741",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -137.77620032182338,
+                        -0.07694989192952306,
+                        -80.7822651300816
+                    ],
+                    "scaling": [
+                        37.120888447720915,
+                        37.12088844772078,
+                        37.120888447720915
+                    ],
+                    "rotation": [
+                        0,
+                        1.1345468285232831,
+                        0
+                    ],
+                    "metadata": {},
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795510003726,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "debris_dest_tiles02.002 (Instanced Mesh)",
+                    "id": "eb1f1fd8-2272-4d9c-a4de-ff64d0f19c78",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -205.75611034074814,
+                        -0.07694989192952306,
+                        -199.92947572050264
+                    ],
+                    "scaling": [
+                        37.12088844772098,
+                        37.12088844772078,
+                        37.12088844772098
+                    ],
+                    "rotation": [
+                        0,
+                        2.1306516578133063,
+                        0
+                    ],
+                    "metadata": {},
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795510013695,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "debris_dest_tiles02.002 (Instanced Mesh)",
+                    "id": "44347dec-0d89-4699-b23f-75b6f85e8b0d",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -139.2717934745374,
+                        -0.07694989192952306,
+                        -310.02427263613254
+                    ],
+                    "scaling": [
+                        37.12088844772098,
+                        37.12088844772078,
+                        37.12088844772098
+                    ],
+                    "rotation": [
+                        0,
+                        2.1306516578133063,
+                        0
+                    ],
+                    "metadata": {},
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795510032073,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "debris_dest_tiles02.002 (Instanced Mesh)",
+                    "id": "0e07606f-90f1-4c8f-87a2-f14713d724d2",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -18.39322405137718,
+                        -0.0769498919295799,
+                        -262.1485875374628
+                    ],
+                    "scaling": [
+                        37.12088844772098,
+                        37.12088844772078,
+                        37.12088844772098
+                    ],
+                    "rotation": [
+                        0,
+                        2.1306516578133063,
+                        0
+                    ],
+                    "metadata": {},
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795510042522,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "debris_dest_tiles02.002 (Instanced Mesh)",
+                    "id": "ab54f53b-ee7e-4a26-bf4f-152a42170257",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        20.740808884214697,
+                        -0.0769498919295799,
+                        -141.4332492701657
+                    ],
+                    "scaling": [
+                        37.12088844772098,
+                        37.12088844772078,
+                        37.12088844772098
+                    ],
+                    "rotation": [
+                        0,
+                        2.1306516578133063,
+                        0
+                    ],
+                    "metadata": {},
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795510053736,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "debris_dest_tiles02.002 (Instanced Mesh)",
+                    "id": "932efaad-5886-4af9-b7e0-d344940108c7",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -22.770503022053173,
+                        -0.0769498919295799,
+                        -24.8880586737916
+                    ],
+                    "scaling": [
+                        37.12088844772098,
+                        37.12088844772078,
+                        37.12088844772098
+                    ],
+                    "rotation": [
+                        0,
+                        2.1306516578133063,
+                        0
+                    ],
+                    "metadata": {},
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795510065052,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "debris_dest_tiles02.002 (Instanced Mesh)",
+                    "id": "0d0a82b1-8db7-4b7c-8c01-83b388ebebe6",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -37.73539763524319,
+                        -0.0769498919295799,
+                        100.38841644687784
+                    ],
+                    "scaling": [
+                        37.120888447721356,
+                        37.12088844772078,
+                        37.120888447721356
+                    ],
+                    "rotation": [
+                        0,
+                        3.1330459036659026,
+                        0
+                    ],
+                    "metadata": {},
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795510074738,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "debris_dest_tiles02.002 (Instanced Mesh)",
+                    "id": "87fe140d-d6b2-4d43-b7a8-351b76126e09",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -38.777794302258364,
+                        -0.0769498919295799,
+                        222.34954727208608
+                    ],
+                    "scaling": [
+                        37.120888447721356,
+                        37.12088844772078,
+                        37.120888447721356
+                    ],
+                    "rotation": [
+                        0,
+                        3.1330459036659026,
+                        0
+                    ],
+                    "metadata": {},
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795510095798,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "debris_dest_tiles02.002 (Instanced Mesh)",
+                    "id": "312209d6-a12a-48ea-95e2-9ca855ed8d25",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        77.09518576896042,
+                        -0.0769498919295799,
+                        101.369868624322
+                    ],
+                    "scaling": [
+                        37.120888447721356,
+                        37.12088844772078,
+                        37.120888447721356
+                    ],
+                    "rotation": [
+                        0,
+                        3.1330459036659026,
+                        0
+                    ],
+                    "metadata": {},
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795531739390,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "debris_dest_tiles02.002 (Instanced Mesh)",
+                    "id": "c0cca53d-7420-4134-b1c3-9fb71391b0bd",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        107.94657324082559,
+                        -0.0769498919295799,
+                        -30.572509184665577
+                    ],
+                    "scaling": [
+                        37.120888447721356,
+                        37.12088844772078,
+                        37.120888447721356
+                    ],
+                    "rotation": [
+                        0,
+                        3.1330459036659026,
+                        0
+                    ],
+                    "metadata": {},
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795531744629,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "debris_dest_tiles02.002 (Instanced Mesh)",
+                    "id": "29a7507e-20e2-47ee-b8ba-558b3b6b614f",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        173.64690515030537,
+                        -0.0769498919295799,
+                        -146.77453162616635
+                    ],
+                    "scaling": [
+                        37.120888447721356,
+                        37.12088844772078,
+                        37.120888447721356
+                    ],
+                    "rotation": [
+                        0,
+                        3.1330459036659026,
+                        0
+                    ],
+                    "metadata": {},
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795531751748,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "debris_dest_tiles02.002 (Instanced Mesh)",
+                    "id": "0a95557d-0add-4883-be45-7ad1b28b62d3",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        99.68137196671947,
+                        -0.0769498919295799,
+                        -260.0092615874662
+                    ],
+                    "scaling": [
+                        37.120888447721356,
+                        37.12088844772078,
+                        37.120888447721356
+                    ],
+                    "rotation": [
+                        0,
+                        3.1330459036659026,
+                        0
+                    ],
+                    "metadata": {},
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795531757031,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "debris_dest_tiles02.002 (Instanced Mesh)",
+                    "id": "092dd114-6d50-4eba-b3ba-7df8e0106ee6",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -37.01795930881084,
+                        -0.0769498919295799,
+                        -385.7884650731659
+                    ],
+                    "scaling": [
+                        37.120888447721356,
+                        37.12088844772078,
+                        37.120888447721356
+                    ],
+                    "rotation": [
+                        0,
+                        3.1330459036659026,
+                        0
+                    ],
+                    "metadata": {},
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795531763431,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "debris_dest_tiles02.002 (Instanced Mesh)",
+                    "id": "a3c33f69-812f-4f48-a62f-05a944045cd8",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        83.03389452429028,
+                        -0.0769498919295799,
+                        -384.7623869164786
+                    ],
+                    "scaling": [
+                        37.120888447721356,
+                        37.12088844772078,
+                        37.120888447721356
+                    ],
+                    "rotation": [
+                        0,
+                        3.1330459036659026,
+                        0
+                    ],
+                    "metadata": {},
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795531768306,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "debris_dest_tiles02.002 (Instanced Mesh)",
+                    "id": "120f838d-6fc3-4f44-abd4-a1f34d2fb1b4",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -263.38594511476265,
+                        -0.0769498919295799,
+                        -297.05159890274103
+                    ],
+                    "scaling": [
+                        37.120888447721356,
+                        37.12088844772078,
+                        37.120888447721356
+                    ],
+                    "rotation": [
+                        0,
+                        3.1330459036659026,
+                        0
+                    ],
+                    "metadata": {},
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795531773183,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "debris_dest_tiles02.002 (Instanced Mesh)",
+                    "id": "ef48f5c1-cace-416a-b694-c406e0876b3d",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -321.300314110871,
+                        -0.0769498919295799,
+                        -163.65117322562605
+                    ],
+                    "scaling": [
+                        37.120888447721356,
+                        37.12088844772078,
+                        37.120888447721356
+                    ],
+                    "rotation": [
+                        0,
+                        3.1330459036659026,
+                        0
+                    ],
+                    "metadata": {},
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795531782226,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "debris_dest_tiles02.002 (Instanced Mesh)",
+                    "id": "ac3071e2-04e5-4b82-8657-4841728ad5ac",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -346.6416935111738,
+                        -0.0769498919295799,
+                        -16.794202395034628
+                    ],
+                    "scaling": [
+                        37.120888447721356,
+                        37.12088844772078,
+                        37.120888447721356
+                    ],
+                    "rotation": [
+                        0,
+                        3.1330459036659026,
+                        0
+                    ],
+                    "metadata": {},
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795531794917,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "debris_dest_tiles02.002 (Instanced Mesh)",
+                    "id": "bd46c093-f47a-4f80-adc3-2b369ecdbc48",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -339.3824799888811,
+                        -0.0769498919295799,
+                        101.10635750431048
+                    ],
+                    "scaling": [
+                        37.120888447721356,
+                        37.12088844772078,
+                        37.120888447721356
+                    ],
+                    "rotation": [
+                        0,
+                        3.1330459036659026,
+                        0
+                    ],
+                    "metadata": {},
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795531805760,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "debris_dest_tiles02.002 (Instanced Mesh)",
+                    "id": "f8ac29e4-30bd-4523-abc0-7d64cb7a5d84",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -151.33424439321976,
+                        -0.0769498919295799,
+                        160.78745118358484
+                    ],
+                    "scaling": [
+                        37.12088844772177,
+                        37.12088844772078,
+                        37.12088844772177
+                    ],
+                    "rotation": [
+                        0,
+                        -2.2642172129611793,
+                        0
+                    ],
+                    "metadata": {},
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795531812156,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "debris_dest_tiles02.002 (Instanced Mesh)",
+                    "id": "e44e8ee1-72a1-4f75-af08-645f7ac3d72f",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -267.19840243810035,
+                        -0.07694989192898305,
+                        186.37356346434333
+                    ],
+                    "scaling": [
+                        37.12088844772189,
+                        37.12088844772078,
+                        37.12088844772189
+                    ],
+                    "rotation": [
+                        0,
+                        -1.7543548560001838,
+                        0
+                    ],
+                    "metadata": {},
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795531823624,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "debris_dest_tiles02.002 (Instanced Mesh)",
+                    "id": "ea926653-d55e-4a57-994b-8e617696b003",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -180.97393057056968,
+                        -0.0769498919295799,
+                        271.5826362267618
+                    ],
+                    "scaling": [
+                        37.12088844772177,
+                        37.12088844772078,
+                        37.12088844772177
+                    ],
+                    "rotation": [
+                        0,
+                        -2.2642172129611793,
+                        0
+                    ],
+                    "metadata": {},
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795531865171,
+                    "billboardMode": 0
+                }
+            ],
+            "animations": [],
+            "ranges": [],
+            "layerMask": 268435455,
+            "alphaIndex": 1.7976931348623157e+308,
+            "hasVertexAlpha": false,
+            "overlayAlpha": 1,
+            "overlayColor": [
+                0,
+                0,
+                0
+            ],
+            "applyFog": true,
+            "delayLoadingFile": "assets/Scene/Chapter3.scene/geometries/ca529302-503d-4096-8c04-45e4f84e212e.babylonbinarymeshdata",
+            "boundingBoxMaximum": [
+                1.429321050643921,
+                0.14261600375175476,
+                1.5878950357437134
+            ],
+            "boundingBoxMinimum": [
+                -1.6888270378112793,
+                0,
+                -1.6048760414123535
+            ],
+            "_binaryInfo": {
+                "positionsAttrDesc": {
+                    "count": 2208,
+                    "stride": 3,
+                    "offset": 0,
+                    "dataType": 1
+                },
+                "normalsAttrDesc": {
+                    "count": 2208,
+                    "stride": 3,
+                    "offset": 8832,
+                    "dataType": 1
+                },
+                "uvsAttrDesc": {
+                    "count": 1472,
+                    "stride": 2,
+                    "offset": 17664,
+                    "dataType": 1
+                },
+                "indicesAttrDesc": {
+                    "count": 1800,
+                    "stride": 1,
+                    "offset": 23552,
+                    "dataType": 0
+                },
+                "subMeshesAttrDesc": {
+                    "count": 1,
+                    "stride": 5,
+                    "offset": 30752,
+                    "dataType": 0
+                }
+            },
+            "positions": null,
+            "normals": null,
+            "uvs": null,
+            "hasUVs": true,
+            "indices": null
+        }
+    ],
+    "transformNodes": [],
+    "cameras": [],
+    "lights": [],
+    "materials": [
+        {
+            "tags": null,
+            "directIntensity": 1,
+            "emissiveIntensity": 1,
+            "environmentIntensity": 1,
+            "specularIntensity": 1,
+            "disableBumpMap": false,
+            "albedoTexture": {
+                "tags": null,
+                "isBlocking": true,
+                "url": "assets/Texture/AA__side_Roughness.png",
+                "uOffset": 0,
+                "vOffset": 0,
+                "uScale": 1,
+                "vScale": 1,
+                "uAng": 0,
+                "vAng": 0,
+                "wAng": 0,
+                "uRotationCenter": 0.5,
+                "vRotationCenter": 0.5,
+                "wRotationCenter": 0.5,
+                "homogeneousRotationInUVTransform": false,
+                "wrapU": 1,
+                "wrapV": 1,
+                "isCube": false,
+                "is3D": false,
+                "is2DArray": false,
+                "gammaSpace": true,
+                "lodGenerationOffset": 0,
+                "lodGenerationScale": 0,
+                "linearSpecularLOD": false,
+                "name": "assets/Texture/AA__side_Roughness.png",
+                "metadata": {
+                    "baseSize": {
+                        "width": 2048,
+                        "height": 2048
+                    }
+                },
+                "hasAlpha": false,
+                "getAlphaFromRGB": false,
+                "level": 1,
+                "coordinatesIndex": 0,
+                "optimizeUVAllocation": true,
+                "coordinatesMode": 0,
+                "wrapR": 1,
+                "anisotropicFilteringLevel": 4,
+                "invertZ": false,
+                "lodLevelInAlpha": false,
+                "isRenderTarget": false,
+                "animations": [],
+                "invertY": true,
+                "samplingMode": 3,
+                "_creationFlags": 0,
+                "_useSRGBBuffer": false,
+                "internalTextureLabel": "E:/DELLUSION/assets/Texture/AA__side_Roughness.png",
+                "noMipmap": false
+            },
+            "ambientTextureStrength": 1,
+            "ambientTextureImpactOnAnalyticalLights": 0,
+            "reflectivityTexture": {
+                "tags": null,
+                "isBlocking": true,
+                "url": "assets/Texture/Tex/debris tiles_2K_Roughness.png",
+                "uOffset": 0,
+                "vOffset": 0,
+                "uScale": 1,
+                "vScale": 1,
+                "uAng": 0,
+                "vAng": 0,
+                "wAng": 0,
+                "uRotationCenter": 0.5,
+                "vRotationCenter": 0.5,
+                "wRotationCenter": 0.5,
+                "homogeneousRotationInUVTransform": false,
+                "wrapU": 1,
+                "wrapV": 1,
+                "isCube": false,
+                "is3D": false,
+                "is2DArray": false,
+                "gammaSpace": true,
+                "lodGenerationOffset": 0,
+                "lodGenerationScale": 0,
+                "linearSpecularLOD": false,
+                "name": "assets/Texture/Tex/debris tiles_2K_Roughness.png",
+                "metadata": {
+                    "baseSize": {
+                        "width": 2048,
+                        "height": 2048
+                    }
+                },
+                "hasAlpha": false,
+                "getAlphaFromRGB": false,
+                "level": 1,
+                "coordinatesIndex": 0,
+                "optimizeUVAllocation": true,
+                "coordinatesMode": 0,
+                "wrapR": 1,
+                "anisotropicFilteringLevel": 4,
+                "invertZ": false,
+                "lodLevelInAlpha": false,
+                "isRenderTarget": false,
+                "animations": [],
+                "invertY": true,
+                "samplingMode": 3,
+                "_creationFlags": 0,
+                "_useSRGBBuffer": false,
+                "internalTextureLabel": "E:/DELLUSION/assets/Texture/Tex/debris tiles_2K_Roughness.pn",
+                "noMipmap": false
+            },
+            "metallicF0Factor": 1,
+            "metallicReflectanceColor": [
+                1,
+                1,
+                1
+            ],
+            "useOnlyMetallicFromMetallicReflectanceTexture": false,
+            "bumpTexture": {
+                "tags": null,
+                "isBlocking": true,
+                "url": "assets/Texture/Tex/debris tiles_2K_NormalGL.png",
+                "uOffset": 0,
+                "vOffset": 0,
+                "uScale": 1,
+                "vScale": 1,
+                "uAng": 0,
+                "vAng": 0,
+                "wAng": 0,
+                "uRotationCenter": 0.5,
+                "vRotationCenter": 0.5,
+                "wRotationCenter": 0.5,
+                "homogeneousRotationInUVTransform": false,
+                "wrapU": 1,
+                "wrapV": 1,
+                "isCube": false,
+                "is3D": false,
+                "is2DArray": false,
+                "gammaSpace": true,
+                "lodGenerationOffset": 0,
+                "lodGenerationScale": 0,
+                "linearSpecularLOD": false,
+                "name": "assets/Texture/Tex/debris tiles_2K_NormalGL.png",
+                "metadata": {
+                    "baseSize": {
+                        "width": 2048,
+                        "height": 2048
+                    }
+                },
+                "hasAlpha": false,
+                "getAlphaFromRGB": false,
+                "level": 1,
+                "coordinatesIndex": 0,
+                "optimizeUVAllocation": true,
+                "coordinatesMode": 0,
+                "wrapR": 1,
+                "anisotropicFilteringLevel": 4,
+                "invertZ": false,
+                "lodLevelInAlpha": false,
+                "isRenderTarget": false,
+                "animations": [],
+                "invertY": true,
+                "samplingMode": 3,
+                "_creationFlags": 0,
+                "_useSRGBBuffer": false,
+                "internalTextureLabel": "E:/DELLUSION/assets/Texture/Tex/debris tiles_2K_NormalGL.png",
+                "noMipmap": false
+            },
+            "ambient": [
+                0,
+                0,
+                0
+            ],
+            "albedo": [
+                1,
+                1,
+                1
+            ],
+            "baseWeight": 1,
+            "reflectivity": [
+                1,
+                1,
+                1
+            ],
+            "reflection": [
+                1,
+                1,
+                1
+            ],
+            "emissive": [
+                0,
+                0,
+                0
+            ],
+            "microSurface": 1,
+            "useLightmapAsShadowmap": false,
+            "useAlphaFromAlbedoTexture": false,
+            "forceAlphaTest": false,
+            "alphaCutOff": 0.35999999999999976,
+            "useSpecularOverAlpha": true,
+            "useMicroSurfaceFromReflectivityMapAlpha": false,
+            "useRoughnessFromMetallicTextureAlpha": true,
+            "useRoughnessFromMetallicTextureGreen": false,
+            "useMetallnessFromMetallicTextureBlue": false,
+            "useAmbientOcclusionFromMetallicTextureRed": false,
+            "useAmbientInGrayScale": false,
+            "useAutoMicroSurfaceFromReflectivityMap": false,
+            "usePhysicalLightFalloff": true,
+            "useGLTFLightFalloff": false,
+            "useRadianceOverAlpha": true,
+            "useObjectSpaceNormalMap": false,
+            "useParallax": false,
+            "useParallaxOcclusion": false,
+            "parallaxScaleBias": 0.05,
+            "disableLighting": false,
+            "forceIrradianceInFragment": false,
+            "maxSimultaneousLights": 8,
+            "invertNormalMapX": false,
+            "invertNormalMapY": false,
+            "twoSidedLighting": false,
+            "useAlphaFresnel": false,
+            "useLinearAlphaFresnel": false,
+            "forceNormalForward": false,
+            "enableSpecularAntiAliasing": false,
+            "useHorizonOcclusion": true,
+            "useRadianceOcclusion": true,
+            "unlit": false,
+            "applyDecalMapAfterDetailMap": false,
+            "_imageProcessingConfiguration": {
+                "tags": null,
+                "colorCurves": {
+                    "tags": null,
+                    "_globalHue": 30,
+                    "_globalDensity": 0,
+                    "_globalSaturation": 0,
+                    "_globalExposure": 0,
+                    "_highlightsHue": 30,
+                    "_highlightsDensity": 0,
+                    "_highlightsSaturation": 0,
+                    "_highlightsExposure": 0,
+                    "_midtonesHue": 30,
+                    "_midtonesDensity": 0,
+                    "_midtonesSaturation": 0,
+                    "_midtonesExposure": 0
+                },
+                "_colorCurvesEnabled": false,
+                "_colorGradingEnabled": false,
+                "_colorGradingWithGreenDepth": true,
+                "_colorGradingBGR": true,
+                "_exposure": 1,
+                "_toneMappingEnabled": false,
+                "_toneMappingType": 0,
+                "_contrast": 1,
+                "_whiteBalanceEnabled": false,
+                "_temperature": 6500,
+                "_tint": 0,
+                "vignetteStretch": 0,
+                "vignetteCenterX": 0,
+                "vignetteCenterY": 0,
+                "vignetteWeight": 1.5,
+                "vignetteColor": [
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                "vignetteCameraFov": 0.5,
+                "_vignetteBlendMode": 0,
+                "_vignetteEnabled": false,
+                "_ditheringEnabled": false,
+                "_ditheringIntensity": 0.00392156862745098,
+                "_skipFinalColorClamp": false,
+                "_applyByPostProcess": true,
+                "_isEnabled": true,
+                "outputTextureWidth": 0,
+                "outputTextureHeight": 0
+            },
+            "pointsCloud": false,
+            "fillMode": 0,
+            "id": "53bec8be-4dc6-413f-b2c5-c0cc2d6c6d8c",
+            "name": "New PBR Material",
+            "checkReadyOnEveryCall": false,
+            "checkReadyOnlyOnce": false,
+            "state": "",
+            "alpha": 1,
+            "backFaceCulling": true,
+            "textureRepetitionMode": 0,
+            "textureRepetitionHexTilingParams": [
+                1,
+                0.6,
+                7,
+                0.5
+            ],
+            "cullBackFaces": true,
+            "_alphaMode": [
+                2
+            ],
+            "_needDepthPrePass": false,
+            "disableDepthWrite": false,
+            "disableColorWrite": false,
+            "forceDepthWrite": false,
+            "depthFunction": 0,
+            "separateCullingPass": false,
+            "fogEnabled": true,
+            "pointSize": 1,
+            "zOffset": 0,
+            "zOffsetUnits": 0,
+            "_isVertexOutputInvariant": false,
+            "stencil": {
+                "tags": null,
+                "func": 519,
+                "backFunc": 519,
+                "funcRef": 1,
+                "funcMask": 255,
+                "opStencilFail": 7680,
+                "opDepthFail": 7680,
+                "opStencilDepthPass": 7681,
+                "backOpStencilFail": 7680,
+                "backOpDepthFail": 7680,
+                "backOpStencilDepthPass": 7681,
+                "mask": 255,
+                "enabled": false
+            },
+            "uniqueId": 1795509594230,
+            "plugins": {
+                "PBRBRDFConfiguration": {
+                    "tags": null,
+                    "useEnergyConservation": true,
+                    "useSmithVisibilityHeightCorrelated": true,
+                    "useSphericalHarmonics": true,
+                    "useSpecularGlossinessInputEnergyConservation": true,
+                    "mixIblRadianceWithIrradiance": true,
+                    "useLegacySpecularEnergyConservation": true,
+                    "baseDiffuseModel": 0,
+                    "dielectricSpecularModel": 0,
+                    "conductorSpecularModel": 0,
+                    "name": "PBRBRDF",
+                    "priority": 90,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                },
+                "PBRClearCoatConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "indexOfRefraction": 1.5,
+                    "useRoughnessFromMainTexture": true,
+                    "remapF0OnInterfaceChange": true,
+                    "isTintEnabled": false,
+                    "intensity": 1,
+                    "roughness": 0,
+                    "tintColor": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "tintColorAtDistance": 1,
+                    "tintThickness": 1,
+                    "name": "PBRClearCoat",
+                    "priority": 100,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                },
+                "PBRIridescenceConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "intensity": 1,
+                    "minimumThickness": 100,
+                    "maximumThickness": 400,
+                    "indexOfRefraction": 1.3,
+                    "name": "PBRIridescence",
+                    "priority": 110,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                },
+                "PBRAnisotropicConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "legacy": false,
+                    "intensity": 1,
+                    "direction": [
+                        1,
+                        0
+                    ],
+                    "name": "PBRAnisotropic",
+                    "priority": 110,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                },
+                "PBRSheenConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "linkSheenWithAlbedo": false,
+                    "useRoughnessFromMainTexture": true,
+                    "albedoScaling": false,
+                    "intensity": 1,
+                    "color": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "name": "Sheen",
+                    "priority": 120,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                },
+                "PBRSubSurfaceConfiguration": {
+                    "tags": null,
+                    "isRefractionEnabled": false,
+                    "isTranslucencyEnabled": false,
+                    "isDispersionEnabled": false,
+                    "isScatteringEnabled": false,
+                    "useAlbedoToTintRefraction": false,
+                    "useAlbedoToTintTranslucency": false,
+                    "indexOfRefraction": 1.5,
+                    "invertRefractionY": false,
+                    "linkRefractionWithTransparency": false,
+                    "useMaskFromThicknessTexture": false,
+                    "useGltfStyleTextures": true,
+                    "_scatteringDiffusionProfileIndex": 0,
+                    "refractionIntensity": 1,
+                    "translucencyIntensity": 1,
+                    "_volumeIndexOfRefraction": -1,
+                    "minimumThickness": 0,
+                    "maximumThickness": 1,
+                    "useThicknessAsDepth": false,
+                    "tintColor": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "tintColorAtDistance": 1,
+                    "dispersion": 0,
+                    "diffusionDistance": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "applyAlbedoAfterSubSurface": false,
+                    "legacyTranslucency": false,
+                    "name": "PBRSubSurface",
+                    "priority": 130,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": true
+                },
+                "DetailMapConfiguration": {
+                    "tags": null,
+                    "normalBlendMethod": 0,
+                    "isEnabled": false,
+                    "diffuseBlendLevel": 1,
+                    "roughnessBlendLevel": 1,
+                    "bumpLevel": 1,
+                    "name": "DetailMap",
+                    "priority": 140,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                }
+            },
+            "customType": "BABYLON.PBRMaterial"
+        }
+    ],
+    "geometries": {
+        "boxes": [],
+        "spheres": [],
+        "cylinders": [],
+        "toruses": [],
+        "grounds": [],
+        "planes": [],
+        "torusKnots": [],
+        "vertexData": []
+    },
+    "metadata": {},
+    "basePoseMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+    ]
+}

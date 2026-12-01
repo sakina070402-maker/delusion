@@ -1,0 +1,66 @@
+{
+    "tags": null,
+    "shadowFrustumSize": 0,
+    "shadowOrthoScale": 0.1,
+    "autoUpdateExtends": true,
+    "autoCalcShadowZBounds": false,
+    "orthoLeft": 1.7976931348623157e+308,
+    "orthoRight": 5e-324,
+    "orthoTop": 5e-324,
+    "orthoBottom": 1.7976931348623157e+308,
+    "position": [
+        179.70185054589007,
+        277.28216519004036,
+        -311.7704037946305
+    ],
+    "direction": [
+        15,
+        -2.269999999999959,
+        28.390000000000008
+    ],
+    "range": 1.7976931348623157e+308,
+    "intensityMode": 0,
+    "radius": 0.00001,
+    "diffuse": [
+        1,
+        1,
+        1
+    ],
+    "specular": [
+        1,
+        1,
+        1
+    ],
+    "falloffType": 0,
+    "intensity": 1,
+    "_renderPriority": 0,
+    "shadowEnabled": true,
+    "excludeWithLayerMask": 0,
+    "includeOnlyWithLayerMask": 0,
+    "lightmapMode": 0,
+    "name": "New Directional Light",
+    "id": "ba2d6c0b-fd13-44aa-9f8a-337f80efdbf7",
+    "state": "",
+    "metadata": {
+        "volumetricLighting": {
+            "enabled": false,
+            "volumeIntensity": 1,
+            "anisotropy": 0.35,
+            "useCustomColor": false,
+            "color": [
+                1,
+                1,
+                1
+            ],
+            "castVolumetricShadows": false,
+            "shadowDarkness": 1,
+            "rangeMultiplier": 1,
+            "priority": 0
+        }
+    },
+    "uniqueId": 1795521590750,
+    "type": 1,
+    "animations": [],
+    "ranges": [],
+    "isEnabled": true
+}

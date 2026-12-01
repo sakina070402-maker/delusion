@@ -1,0 +1,56 @@
+{
+    "tags": null,
+    "position": [
+        -10.48630178985313,
+        2.7194870079407565,
+        321.7227472712158
+    ],
+    "rotation": [
+        0,
+        0,
+        0
+    ],
+    "rotationQuaternion": [
+        0,
+        0,
+        0,
+        1
+    ],
+    "scaling": [
+        1,
+        1,
+        1
+    ],
+    "billboardMode": 0,
+    "scalingDeterminant": 1,
+    "infiniteDistance": false,
+    "ignoreNonUniformScaling": false,
+    "reIntegrateRotationIntoRotationQuaternion": false,
+    "name": "RootNode",
+    "id": "26cea193-f57e-4b00-8d5c-e6dc37f4c0af",
+    "state": "",
+    "metadata": {},
+    "type": "TransformNode",
+    "uniqueId": 1795505675661,
+    "localMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+    ],
+    "isEnabled": true,
+    "animations": [],
+    "ranges": []
+}

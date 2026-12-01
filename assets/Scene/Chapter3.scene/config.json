@@ -1,0 +1,170 @@
+{
+    "clearColor": [
+        0.338314531065836,
+        0.2921910877573823,
+        0.33357817952161267,
+        1
+    ],
+    "ambientColor": [
+        0,
+        0,
+        0
+    ],
+    "environment": {
+        "iblIntensity": 1,
+        "environmentIntensity": 1
+    },
+    "fog": {
+        "fogEnabled": true,
+        "fogMode": 1,
+        "fogStart": 10,
+        "fogEnd": 1000,
+        "fogDensity": 0.0001,
+        "fogColor": [
+            0.7282608695652177,
+            0,
+            1
+        ]
+    },
+    "physics": {
+        "gravity": [
+            0,
+            -981,
+            0
+        ]
+    },
+    "volumetricLightingRenderingPipelineConfiguration": null,
+    "rendering": [
+        {
+            "cameraId": "3cc9ef80-8c60-43e0-bcc4-1b55ff36010d",
+            "ssao2RenderingPipeline": null,
+            "vlsPostProcess": null,
+            "ssrRenderingPipeline": null,
+            "motionBlurPostProcess": null,
+            "defaultRenderingPipeline": null,
+            "taaRenderingPipeline": null,
+            "iblShadowsRenderPipeline": null
+        },
+        {
+            "cameraId": "b8daccb0-3ba8-4580-a6f4-a193518a6b0c"
+        }
+    ],
+    "metadata": {
+        "rendering": [
+            {
+                "cameraId": "b8daccb0-3ba8-4580-a6f4-a193518a6b0c"
+            }
+        ],
+        "volumetricLightingRenderingPipelineConfiguration": null,
+        "physicsGravity": [
+            0,
+            -981,
+            0
+        ]
+    },
+    "editorCamera": {
+        "tags": null,
+        "ellipsoid": [
+            0.5,
+            1,
+            0.5
+        ],
+        "ellipsoidOffset": [
+            0,
+            0,
+            0
+        ],
+        "checkCollisions": false,
+        "applyGravity": false,
+        "updateUpVectorFromRotation": false,
+        "rotation": [
+            1.0023751611029652,
+            22.115103780031816,
+            0
+        ],
+        "speed": 20,
+        "inertia": 0.5,
+        "mode": 0,
+        "position": [
+            -146.39601461709552,
+            729.706513808245,
+            -8.00182446026307
+        ],
+        "upVector": [
+            0,
+            1,
+            0
+        ],
+        "fov": 0.8,
+        "projectionPlaneTilt": 0,
+        "minZ": 1,
+        "maxZ": 1500000,
+        "layerMask": 268435455,
+        "fovMode": 0,
+        "cameraRigMode": 0,
+        "ignoreCameraMaxZ": false,
+        "name": "Editor preview",
+        "id": "3cc9ef80-8c60-43e0-bcc4-1b55ff36010d",
+        "state": "",
+        "type": "EditorCamera",
+        "inputsmgr": {
+            "FreeCameraKeyboardMoveInput": {
+                "tags": null,
+                "keysUp": [
+                    87
+                ],
+                "keysUpward": [
+                    69
+                ],
+                "keysDown": [
+                    83
+                ],
+                "keysDownward": [
+                    81
+                ],
+                "keysLeft": [
+                    65
+                ],
+                "keysRight": [
+                    68
+                ],
+                "rotationSpeed": 0.5,
+                "keysRotateLeft": [],
+                "keysRotateRight": [],
+                "keysRotateUp": [],
+                "keysRotateDown": []
+            },
+            "FreeCameraMouseInput": {
+                "tags": null,
+                "buttons": [
+                    0,
+                    1,
+                    2
+                ],
+                "angularSensibility": 500
+            },
+            "FreeCameraMouseWheelInput": {
+                "tags": null,
+                "wheelXMoveRelative": 0,
+                "wheelYMoveRelative": 2,
+                "wheelPrecisionX": 3,
+                "wheelPrecisionY": 3,
+                "wheelPrecisionZ": 3
+            },
+            "EditorFreeCameraPanInput": {
+                "tags": null
+            }
+        },
+        "animations": [],
+        "ranges": [],
+        "isEnabled": true
+    },
+    "animations": [],
+    "clusteredLight": {
+        "maxRange": 14010,
+        "depthSlices": 1,
+        "verticalTiles": 64,
+        "horizontalTiles": 64,
+        "lights": []
+    }
+}

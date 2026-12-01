@@ -1,0 +1,1180 @@
+{
+    "meshes": [
+        {
+            "name": "Group_001",
+            "id": "726cc042-5b00-46ec-b6fa-a872fba35840",
+            "uniqueId": 1795533661797,
+            "type": "Mesh",
+            "position": [
+                -189.2500900223705,
+                4.7209963716099423e-8,
+                -1.080003868448955
+            ],
+            "rotationQuaternion": [
+                0.6981537508219083,
+                -0.11216667093695988,
+                0.1121666660339904,
+                0.6981537203045184
+            ],
+            "scaling": [
+                1.8354558428094612,
+                1.8354558428095127,
+                1.8354558428093857
+            ],
+            "localMatrix": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1
+            ],
+            "isEnabled": true,
+            "isVisible": true,
+            "infiniteDistance": false,
+            "pickable": true,
+            "receiveShadows": true,
+            "billboardMode": 0,
+            "visibility": 1,
+            "alwaysSelectAsActiveMesh": false,
+            "checkCollisions": true,
+            "ellipsoid": [
+                0.5,
+                1,
+                0.5
+            ],
+            "ellipsoidOffset": [
+                0,
+                0,
+                0
+            ],
+            "doNotSyncBoundingInfo": false,
+            "isBlocker": false,
+            "sideOrientation": 1,
+            "isUnIndexed": false,
+            "geometryUniqueId": 1795533661799,
+            "geometryId": "2b525399-a9d7-4ed4-b29f-6eb8b1d84778",
+            "subMeshes": null,
+            "materialUniqueId": 1795533661800,
+            "materialId": "af01af64-81b7-4b90-8065-06cfa450a1af",
+            "metadata": {
+                "scripts": [
+                    {
+                        "enabled": false,
+                        "key": "scripts/Scene3/MirrorFloatController.ts",
+                        "_id": "3d0c2520-e7d2-45dd-9bcc-f988097ce2cd",
+                        "debugOnly": false
+                    }
+                ],
+                "parentId": 1795533661798
+            },
+            "instances": [
+                {
+                    "name": "Group_001 (Instanced Mesh)",
+                    "id": "6a203082-8388-4cfc-bdf8-20752f22baf3",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -170.08142061899935,
+                        0.0000025875288436338906,
+                        -59.19549206398861
+                    ],
+                    "scaling": [
+                        1.8354558428094612,
+                        1.8354558428095127,
+                        1.8354558428093857
+                    ],
+                    "rotationQuaternion": [
+                        0.6981537508219083,
+                        -0.11216667093695988,
+                        0.1121666660339904,
+                        0.6981537203045184
+                    ],
+                    "metadata": {
+                        "parentId": 1795533661798
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795533822008,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Group_001 (Instanced Mesh)",
+                    "id": "221388b3-82c9-40e9-8434-166a28e75df1",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -150.2070630904988,
+                        0.000005221368711172403,
+                        -119.4504824358495
+                    ],
+                    "scaling": [
+                        1.8354558428094612,
+                        1.8354558428095127,
+                        1.8354558428093857
+                    ],
+                    "rotationQuaternion": [
+                        0.6981537508219083,
+                        -0.11216667093695988,
+                        0.1121666660339904,
+                        0.6981537203045184
+                    ],
+                    "metadata": {
+                        "parentId": 1795533661798
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795533834221,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Group_001 (Instanced Mesh)",
+                    "id": "3ed4d592-d58a-45f7-8911-07cb28b43526",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -89.73396211360051,
+                        0.000006092825465930929,
+                        -139.38699889964715
+                    ],
+                    "scaling": [
+                        1.8354558428094885,
+                        1.8354558428095618,
+                        1.835455842809424
+                    ],
+                    "rotationQuaternion": [
+                        0.5856570712484592,
+                        -0.3962395951346576,
+                        0.3962395778144115,
+                        0.5856570456484381
+                    ],
+                    "metadata": {
+                        "parentId": 1795533661798
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795533839605,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Group_001 (Instanced Mesh)",
+                    "id": "c4015b64-638d-4633-82db-00ae96cff570",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -27.11643888696935,
+                        0.000007189677456720389,
+                        -164.47987593735087
+                    ],
+                    "scaling": [
+                        1.8354558428094885,
+                        1.8354558428095618,
+                        1.835455842809424
+                    ],
+                    "rotationQuaternion": [
+                        0.5856570712484592,
+                        -0.3962395951346576,
+                        0.3962395778144115,
+                        0.5856570456484381
+                    ],
+                    "metadata": {
+                        "parentId": 1795533661798
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795533857397,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Group_001 (Instanced Mesh)",
+                    "id": "54c345da-6df9-45e5-845b-c534a90037a0",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        35.44780741978924,
+                        0.000007792737870104816,
+                        -178.2761779651765
+                    ],
+                    "scaling": [
+                        1.8354558428095087,
+                        1.8354558428095822,
+                        1.8354558428094414
+                    ],
+                    "rotationQuaternion": [
+                        0.5243195504131116,
+                        -0.4744354865631404,
+                        0.47443546582482166,
+                        0.5243195274942306
+                    ],
+                    "metadata": {
+                        "parentId": 1795533661798
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795533861829,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Group_001 (Instanced Mesh)",
+                    "id": "e2763dce-9865-4219-a40e-d19cb4719db1",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        100.39915618655917,
+                        0.000008077057976008106,
+                        -184.78055593199093
+                    ],
+                    "scaling": [
+                        1.8354558428095091,
+                        1.835455842809583,
+                        1.835455842809443
+                    ],
+                    "rotationQuaternion": [
+                        0.5243195504131117,
+                        -0.4744354865631408,
+                        0.4744354658248216,
+                        0.5243195274942303
+                    ],
+                    "metadata": {
+                        "parentId": 1795533661798
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795533871246,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Group_001 (Instanced Mesh)",
+                    "id": "a7d53ce4-ea92-443a-9278-6a71e6637958",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        156.48893436600602,
+                        0.000007135304314953572,
+                        -163.23579947291807
+                    ],
+                    "scaling": [
+                        1.8354558428095233,
+                        1.8354558428095942,
+                        1.8354558428094512
+                    ],
+                    "rotationQuaternion": [
+                        -0.4286348151370715,
+                        0.5623808470318151,
+                        -0.5623808224492566,
+                        -0.42863479640071744
+                    ],
+                    "metadata": {
+                        "parentId": 1795533661798
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795533880379,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Group_001 (Instanced Mesh)",
+                    "id": "970affb5-fb9a-41e2-83e0-ab470634a52b",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        160.0234779569787,
+                        0.000004048800567035826,
+                        -92.62520975683668
+                    ],
+                    "scaling": [
+                        1.835455842809597,
+                        1.835455842809621,
+                        1.835455842809477
+                    ],
+                    "rotationQuaternion": [
+                        -0.07511683578711735,
+                        0.703105598638743,
+                        -0.7031055679048577,
+                        -0.07511683250359888
+                    ],
+                    "metadata": {
+                        "parentId": 1795533661798
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795533890213,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Group_001 (Instanced Mesh)",
+                    "id": "5e9beca0-a86d-4fb1-a2a1-17e042076f34",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        176.00631960580193,
+                        0.0000014041942295595078,
+                        -32.123979868873136
+                    ],
+                    "scaling": [
+                        1.8354558428096057,
+                        1.835455842809623,
+                        1.8354558428094767
+                    ],
+                    "rotationQuaternion": [
+                        -0.07511683578711725,
+                        0.703105598638743,
+                        -0.7031055679048577,
+                        -0.07511683250359863
+                    ],
+                    "metadata": {
+                        "parentId": 1795533661798
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795533902789,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Group_001 (Instanced Mesh)",
+                    "id": "b90afcbc-2ca1-4b38-b935-da0f73b5aa1a",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        191.2571937175554,
+                        -0.0000016801253865939003,
+                        38.436661213596125
+                    ],
+                    "scaling": [
+                        1.8354558428096057,
+                        1.835455842809623,
+                        1.8354558428094767
+                    ],
+                    "rotationQuaternion": [
+                        -0.07511683578711725,
+                        0.703105598638743,
+                        -0.7031055679048577,
+                        -0.07511683250359863
+                    ],
+                    "metadata": {
+                        "parentId": 1795533661798
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795533909798,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Group_001 (Instanced Mesh)",
+                    "id": "f11b86b7-c003-4f65-9967-b395d0c12e9a",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        162.6348552714836,
+                        -0.0000043091098369529846,
+                        98.58044834234876
+                    ],
+                    "scaling": [
+                        1.8354558428096246,
+                        1.8354558428096346,
+                        1.8354558428094903
+                    ],
+                    "rotationQuaternion": [
+                        0.16157393434798675,
+                        0.6883995101647923,
+                        -0.6883994800737212,
+                        0.16157392728536615
+                    ],
+                    "metadata": {
+                        "parentId": 1795533661798
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795533914773,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Group_001 (Instanced Mesh)",
+                    "id": "21fa5372-9415-4d1c-af27-191722e3a124",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        133.3750936562591,
+                        -0.000006883642424959646,
+                        157.47852906038625
+                    ],
+                    "scaling": [
+                        1.8354558428096246,
+                        1.8354558428096346,
+                        1.8354558428094903
+                    ],
+                    "rotationQuaternion": [
+                        0.16157393434798675,
+                        0.6883995101647923,
+                        -0.6883994800737212,
+                        0.16157392728536615
+                    ],
+                    "metadata": {
+                        "parentId": 1795533661798
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795533938526,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Group_001 (Instanced Mesh)",
+                    "id": "c367e131-1e4f-46c0-834c-03b891f4a4d1",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        104.1257332679813,
+                        -0.000009457259821488151,
+                        216.35567275534297
+                    ],
+                    "scaling": [
+                        1.8354558428096246,
+                        1.8354558428096346,
+                        1.8354558428094903
+                    ],
+                    "rotationQuaternion": [
+                        0.16157393434798675,
+                        0.6883995101647923,
+                        -0.6883994800737212,
+                        0.16157392728536615
+                    ],
+                    "metadata": {
+                        "parentId": 1795533661798
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795533942286,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Group_001 (Instanced Mesh)",
+                    "id": "7e1ef0fc-8387-4808-a599-7e47dc26e3fe",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        57.91281004392894,
+                        -0.00001135858823708702,
+                        259.85270567417865
+                    ],
+                    "scaling": [
+                        1.8354558428096401,
+                        1.8354558428096408,
+                        1.835455842809497
+                    ],
+                    "rotationQuaternion": [
+                        0.2689175538074756,
+                        0.6539750538896856,
+                        -0.6539750253033576,
+                        0.26891754205268786
+                    ],
+                    "metadata": {
+                        "parentId": 1795533661798
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795533948214,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Group_001 (Instanced Mesh)",
+                    "id": "ec30b92d-5cca-4b16-ba8c-201bd64a81b7",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        10.129818632799072,
+                        -0.000013468854581866196,
+                        308.12964836806276
+                    ],
+                    "scaling": [
+                        1.8354558428096401,
+                        1.8354558428096408,
+                        1.835455842809497
+                    ],
+                    "rotationQuaternion": [
+                        0.2689175538074756,
+                        0.6539750538896856,
+                        -0.6539750253033576,
+                        0.26891754205268786
+                    ],
+                    "metadata": {
+                        "parentId": 1795533661798
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795533958337,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Group_001 (Instanced Mesh)",
+                    "id": "8eeb0414-a99e-40df-be16-1a5bbada554b",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -50.60965484466175,
+                        -0.000013454538092982915,
+                        307.8021003158134
+                    ],
+                    "scaling": [
+                        1.8354558428096723,
+                        1.8354558428096528,
+                        1.8354558428095131
+                    ],
+                    "rotationQuaternion": [
+                        0.4859831333805717,
+                        0.5136345159015469,
+                        -0.5136344934497193,
+                        0.48598311213748496
+                    ],
+                    "metadata": {
+                        "parentId": 1795533661798
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795533963014,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Group_001 (Instanced Mesh)",
+                    "id": "496fb32f-cbc3-488c-b369-c2fb49664708",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -106.81384773368214,
+                        -0.000012838344088939024,
+                        293.70523366033547
+                    ],
+                    "scaling": [
+                        1.835455842809702,
+                        1.8354558428096779,
+                        1.8354558428095362
+                    ],
+                    "rotationQuaternion": [
+                        0.5847138892538599,
+                        0.39763009137821625,
+                        -0.3976300739971262,
+                        0.5847138636950694
+                    ],
+                    "metadata": {
+                        "parentId": 1795533661798
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795533973628,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Group_001 (Instanced Mesh)",
+                    "id": "2c654e4a-f351-4ce5-8632-6b6d8af64415",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -159.7289091170012,
+                        -0.000011527109590181439,
+                        263.7078125844716
+                    ],
+                    "scaling": [
+                        1.8354558428097068,
+                        1.8354558428096828,
+                        1.8354558428095429
+                    ],
+                    "rotationQuaternion": [
+                        0.6221155210466581,
+                        0.33611352297798397,
+                        -0.3361135082858826,
+                        0.6221154938529736
+                    ],
+                    "metadata": {
+                        "parentId": 1795533661798
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795533985841,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Group_001 (Instanced Mesh)",
+                    "id": "4dbe3a0a-62df-4b90-a7dc-54b2788c8dd3",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -210.60410199754926,
+                        -0.00001006979235640415,
+                        230.36843804878782
+                    ],
+                    "scaling": [
+                        1.8354558428097068,
+                        1.8354558428096828,
+                        1.8354558428095429
+                    ],
+                    "rotationQuaternion": [
+                        0.6221155210466581,
+                        0.33611352297798397,
+                        -0.3361135082858826,
+                        0.6221154938529736
+                    ],
+                    "metadata": {
+                        "parentId": 1795533661798
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795533997754,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Group_001 (Instanced Mesh)",
+                    "id": "6e153f27-e4f6-4403-842a-75920a481466",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -232.48848724386505,
+                        -0.000007591053590827457,
+                        173.6618314654737
+                    ],
+                    "scaling": [
+                        1.8354558428097085,
+                        1.8354558428096925,
+                        1.8354558428095509
+                    ],
+                    "rotationQuaternion": [
+                        0.6918121658030459,
+                        0.14627354204616547,
+                        -0.14627353565228043,
+                        0.6918121355627903
+                    ],
+                    "metadata": {
+                        "parentId": 1795533661798
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795534001838,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Group_001 (Instanced Mesh)",
+                    "id": "d2c27697-a0f8-43e4-a74d-91f8fbb6bbcc",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -218.03222177365,
+                        -0.000004991096804518591,
+                        114.1821394196142
+                    ],
+                    "scaling": [
+                        1.83545584280971,
+                        1.8354558428097076,
+                        1.8354558428095618
+                    ],
+                    "rotationQuaternion": [
+                        0.7064381611912445,
+                        -0.03074323126429832,
+                        0.03074322992048594,
+                        0.7064381303116497
+                    ],
+                    "metadata": {
+                        "parentId": 1795533661798
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795534010054,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Group_001 (Instanced Mesh)",
+                    "id": "20032668-2883-40a5-b3c2-f56ec82c7a8e",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -213.03724385592523,
+                        -0.0000023275777019104993,
+                        53.24832706887773
+                    ],
+                    "scaling": [
+                        1.83545584280971,
+                        1.8354558428097076,
+                        1.8354558428095618
+                    ],
+                    "rotationQuaternion": [
+                        0.7064381611912445,
+                        -0.03074323126429832,
+                        0.03074322992048594,
+                        0.7064381303116497
+                    ],
+                    "metadata": {
+                        "parentId": 1795533661798
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795534021253,
+                    "billboardMode": 0
+                }
+            ],
+            "animations": [],
+            "ranges": [],
+            "layerMask": 268435455,
+            "alphaIndex": 1.7976931348623157e+308,
+            "hasVertexAlpha": false,
+            "overlayAlpha": 1,
+            "overlayColor": [
+                0,
+                0,
+                0
+            ],
+            "applyFog": true,
+            "delayLoadingFile": "assets/Scene/Chapter3.scene/geometries/2b525399-a9d7-4ed4-b29f-6eb8b1d84778.babylonbinarymeshdata",
+            "boundingBoxMaximum": [
+                5.400119912866985e-13,
+                36.614200592041016,
+                4.9303800698841484e-32
+            ],
+            "boundingBoxMinimum": [
+                -0.7874019742012024,
+                5.905509948730469,
+                -69.42520141601562
+            ],
+            "_binaryInfo": {
+                "positionsAttrDesc": {
+                    "count": 204,
+                    "stride": 3,
+                    "offset": 0,
+                    "dataType": 1
+                },
+                "normalsAttrDesc": {
+                    "count": 204,
+                    "stride": 3,
+                    "offset": 816,
+                    "dataType": 1
+                },
+                "uvsAttrDesc": {
+                    "count": 136,
+                    "stride": 2,
+                    "offset": 1632,
+                    "dataType": 1
+                },
+                "indicesAttrDesc": {
+                    "count": 126,
+                    "stride": 1,
+                    "offset": 2176,
+                    "dataType": 0
+                },
+                "subMeshesAttrDesc": {
+                    "count": 1,
+                    "stride": 5,
+                    "offset": 2680,
+                    "dataType": 0
+                }
+            },
+            "positions": null,
+            "normals": null,
+            "uvs": null,
+            "hasUVs": true,
+            "indices": null
+        }
+    ],
+    "transformNodes": [],
+    "cameras": [],
+    "lights": [],
+    "materials": [
+        {
+            "tags": null,
+            "directIntensity": 1,
+            "emissiveIntensity": 1,
+            "environmentIntensity": 1,
+            "specularIntensity": 1,
+            "disableBumpMap": false,
+            "ambientTextureStrength": 1,
+            "ambientTextureImpactOnAnalyticalLights": 0,
+            "metallic": 0,
+            "roughness": 1,
+            "metallicF0Factor": 1,
+            "metallicReflectanceColor": [
+                1,
+                1,
+                1
+            ],
+            "useOnlyMetallicFromMetallicReflectanceTexture": false,
+            "ambient": [
+                0,
+                0,
+                0
+            ],
+            "albedo": [
+                0.8,
+                0.8,
+                0.8
+            ],
+            "baseWeight": 1,
+            "reflectivity": [
+                1,
+                1,
+                1
+            ],
+            "reflection": [
+                1,
+                1,
+                1
+            ],
+            "emissive": [
+                0,
+                0,
+                0
+            ],
+            "microSurface": 1,
+            "useLightmapAsShadowmap": false,
+            "useAlphaFromAlbedoTexture": false,
+            "forceAlphaTest": false,
+            "alphaCutOff": 0.4,
+            "useSpecularOverAlpha": true,
+            "useMicroSurfaceFromReflectivityMapAlpha": false,
+            "useRoughnessFromMetallicTextureAlpha": true,
+            "useRoughnessFromMetallicTextureGreen": false,
+            "useMetallnessFromMetallicTextureBlue": false,
+            "useAmbientOcclusionFromMetallicTextureRed": false,
+            "useAmbientInGrayScale": false,
+            "useAutoMicroSurfaceFromReflectivityMap": false,
+            "usePhysicalLightFalloff": true,
+            "useGLTFLightFalloff": false,
+            "useRadianceOverAlpha": true,
+            "useObjectSpaceNormalMap": false,
+            "useParallax": false,
+            "useParallaxOcclusion": false,
+            "parallaxScaleBias": 0.05,
+            "disableLighting": false,
+            "forceIrradianceInFragment": false,
+            "maxSimultaneousLights": 8,
+            "invertNormalMapX": false,
+            "invertNormalMapY": false,
+            "twoSidedLighting": false,
+            "useAlphaFresnel": false,
+            "useLinearAlphaFresnel": false,
+            "forceNormalForward": false,
+            "enableSpecularAntiAliasing": false,
+            "useHorizonOcclusion": true,
+            "useRadianceOcclusion": true,
+            "unlit": false,
+            "applyDecalMapAfterDetailMap": false,
+            "_imageProcessingConfiguration": {
+                "tags": null,
+                "colorCurves": {
+                    "tags": null,
+                    "_globalHue": 30,
+                    "_globalDensity": 0,
+                    "_globalSaturation": 0,
+                    "_globalExposure": 0,
+                    "_highlightsHue": 30,
+                    "_highlightsDensity": 0,
+                    "_highlightsSaturation": 0,
+                    "_highlightsExposure": 0,
+                    "_midtonesHue": 30,
+                    "_midtonesDensity": 0,
+                    "_midtonesSaturation": 0,
+                    "_midtonesExposure": 0
+                },
+                "_colorCurvesEnabled": false,
+                "_colorGradingEnabled": false,
+                "_colorGradingWithGreenDepth": true,
+                "_colorGradingBGR": true,
+                "_exposure": 1,
+                "_toneMappingEnabled": false,
+                "_toneMappingType": 0,
+                "_contrast": 1,
+                "_whiteBalanceEnabled": false,
+                "_temperature": 6500,
+                "_tint": 0,
+                "vignetteStretch": 0,
+                "vignetteCenterX": 0,
+                "vignetteCenterY": 0,
+                "vignetteWeight": 1.5,
+                "vignetteColor": [
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                "vignetteCameraFov": 0.5,
+                "_vignetteBlendMode": 0,
+                "_vignetteEnabled": false,
+                "_ditheringEnabled": false,
+                "_ditheringIntensity": 0.00392156862745098,
+                "_skipFinalColorClamp": false,
+                "_applyByPostProcess": true,
+                "_isEnabled": true,
+                "outputTextureWidth": 0,
+                "outputTextureHeight": 0
+            },
+            "pointsCloud": false,
+            "fillMode": 0,
+            "id": "af01af64-81b7-4b90-8065-06cfa450a1af",
+            "name": "DefaultMaterial",
+            "checkReadyOnEveryCall": false,
+            "checkReadyOnlyOnce": false,
+            "state": "",
+            "alpha": 1,
+            "backFaceCulling": true,
+            "textureRepetitionMode": 0,
+            "textureRepetitionHexTilingParams": [
+                1,
+                0.6,
+                7,
+                0.5
+            ],
+            "cullBackFaces": true,
+            "_alphaMode": [
+                2
+            ],
+            "_needDepthPrePass": false,
+            "disableDepthWrite": false,
+            "disableColorWrite": false,
+            "forceDepthWrite": false,
+            "depthFunction": 0,
+            "separateCullingPass": false,
+            "fogEnabled": true,
+            "pointSize": 1,
+            "zOffset": 0,
+            "zOffsetUnits": 0,
+            "_isVertexOutputInvariant": false,
+            "stencil": {
+                "tags": null,
+                "func": 519,
+                "backFunc": 519,
+                "funcRef": 1,
+                "funcMask": 255,
+                "opStencilFail": 7680,
+                "opDepthFail": 7680,
+                "opStencilDepthPass": 7681,
+                "backOpStencilFail": 7680,
+                "backOpDepthFail": 7680,
+                "backOpStencilDepthPass": 7681,
+                "mask": 255,
+                "enabled": false
+            },
+            "uniqueId": 1795533661800,
+            "plugins": {
+                "PBRBRDFConfiguration": {
+                    "tags": null,
+                    "useEnergyConservation": true,
+                    "useSmithVisibilityHeightCorrelated": true,
+                    "useSphericalHarmonics": true,
+                    "useSpecularGlossinessInputEnergyConservation": true,
+                    "mixIblRadianceWithIrradiance": true,
+                    "useLegacySpecularEnergyConservation": true,
+                    "baseDiffuseModel": 0,
+                    "dielectricSpecularModel": 0,
+                    "conductorSpecularModel": 0,
+                    "name": "PBRBRDF",
+                    "priority": 90,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                },
+                "PBRClearCoatConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "indexOfRefraction": 1.5,
+                    "useRoughnessFromMainTexture": true,
+                    "remapF0OnInterfaceChange": true,
+                    "isTintEnabled": false,
+                    "intensity": 1,
+                    "roughness": 0,
+                    "tintColor": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "tintColorAtDistance": 1,
+                    "tintThickness": 1,
+                    "name": "PBRClearCoat",
+                    "priority": 100,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                },
+                "PBRIridescenceConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "intensity": 1,
+                    "minimumThickness": 100,
+                    "maximumThickness": 400,
+                    "indexOfRefraction": 1.3,
+                    "name": "PBRIridescence",
+                    "priority": 110,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                },
+                "PBRAnisotropicConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "legacy": false,
+                    "intensity": 1,
+                    "direction": [
+                        1,
+                        0
+                    ],
+                    "name": "PBRAnisotropic",
+                    "priority": 110,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                },
+                "PBRSheenConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "linkSheenWithAlbedo": false,
+                    "useRoughnessFromMainTexture": true,
+                    "albedoScaling": false,
+                    "intensity": 1,
+                    "color": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "name": "Sheen",
+                    "priority": 120,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                },
+                "PBRSubSurfaceConfiguration": {
+                    "tags": null,
+                    "isRefractionEnabled": false,
+                    "isTranslucencyEnabled": false,
+                    "isDispersionEnabled": false,
+                    "isScatteringEnabled": false,
+                    "useAlbedoToTintRefraction": false,
+                    "useAlbedoToTintTranslucency": false,
+                    "indexOfRefraction": 1.5,
+                    "invertRefractionY": false,
+                    "linkRefractionWithTransparency": false,
+                    "useMaskFromThicknessTexture": false,
+                    "useGltfStyleTextures": true,
+                    "_scatteringDiffusionProfileIndex": 0,
+                    "refractionIntensity": 1,
+                    "translucencyIntensity": 1,
+                    "_volumeIndexOfRefraction": -1,
+                    "minimumThickness": 0,
+                    "maximumThickness": 1,
+                    "useThicknessAsDepth": false,
+                    "tintColor": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "tintColorAtDistance": 1,
+                    "dispersion": 0,
+                    "diffusionDistance": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "applyAlbedoAfterSubSurface": false,
+                    "legacyTranslucency": false,
+                    "name": "PBRSubSurface",
+                    "priority": 130,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": true
+                },
+                "DetailMapConfiguration": {
+                    "tags": null,
+                    "normalBlendMethod": 0,
+                    "isEnabled": false,
+                    "diffuseBlendLevel": 1,
+                    "roughnessBlendLevel": 1,
+                    "bumpLevel": 1,
+                    "name": "DetailMap",
+                    "priority": 140,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                }
+            },
+            "customType": "BABYLON.PBRMaterial"
+        }
+    ],
+    "geometries": {
+        "boxes": [],
+        "spheres": [],
+        "cylinders": [],
+        "toruses": [],
+        "grounds": [],
+        "planes": [],
+        "torusKnots": [],
+        "vertexData": []
+    },
+    "metadata": {
+        "scripts": [
+            {
+                "enabled": false,
+                "key": "scripts/Scene3/MirrorFloatController.ts",
+                "_id": "3d0c2520-e7d2-45dd-9bcc-f988097ce2cd",
+                "debugOnly": false
+            }
+        ],
+        "parentId": 1795533661798
+    },
+    "basePoseMatrix": [
+        -1.6292100013526106e-7,
+        0.9999999999999734,
+        9.494465481753049e-17,
+        0,
+        4.3711399833056174e-8,
+        7.177016124492309e-15,
+        -0.9999999999999982,
+        0,
+        -0.9999999999999715,
+        -1.6292100002423857e-7,
+        -4.3711399999591395e-8,
+        0,
+        -0.3937005173363465,
+        21.259799999999746,
+        -6.468974426315695e-14,
+        1
+    ]
+}

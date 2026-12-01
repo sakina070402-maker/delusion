@@ -1,0 +1,169 @@
+{
+    "meshes": [
+        {
+            "name": "Path 0",
+            "id": "2b0b52bf-5d1e-4d8d-afdb-1048d99d1e9e",
+            "uniqueId": 1795505080998,
+            "type": "Mesh",
+            "position": [
+                0,
+                0,
+                0
+            ],
+            "rotation": [
+                0,
+                0,
+                0
+            ],
+            "scaling": [
+                1,
+                1,
+                1
+            ],
+            "localMatrix": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1
+            ],
+            "isEnabled": true,
+            "isVisible": true,
+            "infiniteDistance": false,
+            "pickable": true,
+            "receiveShadows": true,
+            "billboardMode": 0,
+            "visibility": 1,
+            "alwaysSelectAsActiveMesh": false,
+            "checkCollisions": false,
+            "ellipsoid": [
+                0.5,
+                1,
+                0.5
+            ],
+            "ellipsoidOffset": [
+                0,
+                0,
+                0
+            ],
+            "doNotSyncBoundingInfo": false,
+            "isBlocker": false,
+            "sideOrientation": 1,
+            "isUnIndexed": false,
+            "geometryUniqueId": 1795505081004,
+            "geometryId": "adcb9898-432b-4854-9b3a-9e73cf384936",
+            "subMeshes": null,
+            "materialId": "default material",
+            "metadata": {
+                "parentId": 1795505080997
+            },
+            "instances": [],
+            "animations": [],
+            "ranges": [],
+            "layerMask": 268435455,
+            "alphaIndex": 1.7976931348623157e+308,
+            "hasVertexAlpha": false,
+            "overlayAlpha": 1,
+            "overlayColor": [
+                0,
+                0,
+                0
+            ],
+            "applyFog": true,
+            "delayLoadingFile": "assets/Scene/Chapter1.scene/geometries/adcb9898-432b-4854-9b3a-9e73cf384936.babylonbinarymeshdata",
+            "boundingBoxMaximum": [
+                1289.9833984375,
+                194.7010498046875,
+                14595.1181640625
+            ],
+            "boundingBoxMinimum": [
+                -957.1754150390625,
+                -1946.2850341796875,
+                13039.69921875
+            ],
+            "_binaryInfo": {
+                "positionsAttrDesc": {
+                    "count": 353970,
+                    "stride": 3,
+                    "offset": 0,
+                    "dataType": 1
+                },
+                "normalsAttrDesc": {
+                    "count": 353970,
+                    "stride": 3,
+                    "offset": 1415880,
+                    "dataType": 1
+                },
+                "uvsAttrDesc": {
+                    "count": 235980,
+                    "stride": 2,
+                    "offset": 2831760,
+                    "dataType": 1
+                },
+                "indicesAttrDesc": {
+                    "count": 117990,
+                    "stride": 1,
+                    "offset": 3775680,
+                    "dataType": 0
+                },
+                "subMeshesAttrDesc": {
+                    "count": 1,
+                    "stride": 5,
+                    "offset": 4247640,
+                    "dataType": 0
+                }
+            },
+            "positions": null,
+            "normals": null,
+            "uvs": null,
+            "hasUVs": true,
+            "indices": null
+        }
+    ],
+    "transformNodes": [],
+    "cameras": [],
+    "lights": [],
+    "materials": [],
+    "geometries": {
+        "boxes": [],
+        "spheres": [],
+        "cylinders": [],
+        "toruses": [],
+        "grounds": [],
+        "planes": [],
+        "torusKnots": [],
+        "vertexData": []
+    },
+    "metadata": {
+        "parentId": 1795505080997
+    },
+    "basePoseMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+    ]
+}

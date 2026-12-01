@@ -1,0 +1,77 @@
+{
+    "tags": null,
+    "angle": 1.5707963267948966,
+    "innerAngle": 0,
+    "projectionTextureLightNear": 0.000001,
+    "projectionTextureLightFar": 1000,
+    "projectionTextureUpDirection": {
+        "_isDirty": true,
+        "_x": 0,
+        "_y": 1,
+        "_z": 0
+    },
+    "exponent": 3.141592653589793,
+    "position": [
+        292.14533165385456,
+        221.28000904052266,
+        -328.306477736258
+    ],
+    "direction": [
+        -145.97999999999988,
+        3.9099999999999957,
+        274.38000000000017
+    ],
+    "range": 1.7976931348623157e+308,
+    "intensityMode": 0,
+    "radius": 0.00001,
+    "diffuse": [
+        1,
+        1,
+        1
+    ],
+    "specular": [
+        1,
+        1,
+        1
+    ],
+    "falloffType": 0,
+    "intensity": 1,
+    "_renderPriority": 0,
+    "shadowEnabled": true,
+    "excludeWithLayerMask": 0,
+    "includeOnlyWithLayerMask": 0,
+    "lightmapMode": 0,
+    "name": "New Spot Light",
+    "id": "047defaa-490f-4500-b011-9e27e1eecec7",
+    "state": "",
+    "metadata": {
+        "volumetricLighting": {
+            "enabled": false,
+            "volumeIntensity": 1,
+            "anisotropy": 0.35,
+            "useCustomColor": false,
+            "color": [
+                1,
+                1,
+                1
+            ],
+            "castVolumetricShadows": false,
+            "shadowDarkness": 1,
+            "rangeMultiplier": 1,
+            "priority": 0
+        },
+        "scripts": [
+            {
+                "enabled": true,
+                "key": "scripts/Scene2/SpotlightShadowSetup.ts",
+                "_id": "9b400792-6a09-4548-aa3f-9afe88236e13",
+                "debugOnly": false
+            }
+        ]
+    },
+    "uniqueId": 1795526872734,
+    "type": 2,
+    "animations": [],
+    "ranges": [],
+    "isEnabled": true
+}

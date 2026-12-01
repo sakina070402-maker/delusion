@@ -1,0 +1,65 @@
+{
+    "tags": null,
+    "position": [
+        -101.70805217234829,
+        1.8999349756215054,
+        -158.20000508135524
+    ],
+    "rotation": [
+        0,
+        0,
+        0
+    ],
+    "rotationQuaternion": [
+        0,
+        0,
+        0,
+        1
+    ],
+    "scaling": [
+        1,
+        1,
+        1
+    ],
+    "billboardMode": 0,
+    "scalingDeterminant": 1,
+    "infiniteDistance": false,
+    "ignoreNonUniformScaling": false,
+    "reIntegrateRotationIntoRotationQuaternion": false,
+    "name": "RootNode",
+    "id": "c8b800ef-7628-43ac-8614-dbdb935634ee",
+    "state": "",
+    "metadata": {
+        "scripts": [
+            {
+                "enabled": true,
+                "key": "scripts/Scene3/MirrorFloatController.ts",
+                "_id": "2582636c-766c-4c55-a5e9-fa03c7c739a0",
+                "debugOnly": false
+            }
+        ]
+    },
+    "type": "TransformNode",
+    "uniqueId": 1795533661798,
+    "localMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+    ],
+    "isEnabled": true,
+    "animations": [],
+    "ranges": []
+}

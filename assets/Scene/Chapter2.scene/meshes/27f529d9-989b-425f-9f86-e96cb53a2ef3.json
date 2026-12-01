@@ -1,0 +1,1256 @@
+{
+    "meshes": [
+        {
+            "name": "Sphere002",
+            "id": "27f529d9-989b-425f-9f86-e96cb53a2ef3",
+            "uniqueId": 1795521652385,
+            "type": "Mesh",
+            "position": [
+                35.963589530843834,
+                125.17005036114654,
+                0.0000011980781462536628
+            ],
+            "rotationQuaternion": [
+                0.7071067966408636,
+                0,
+                0,
+                0.7071067657322311
+            ],
+            "scaling": [
+                0.1832957674854583,
+                0.18329576748545617,
+                0.18329576748545617
+            ],
+            "localMatrix": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1
+            ],
+            "isEnabled": true,
+            "isVisible": true,
+            "infiniteDistance": false,
+            "pickable": true,
+            "receiveShadows": true,
+            "billboardMode": 0,
+            "visibility": 1,
+            "alwaysSelectAsActiveMesh": false,
+            "checkCollisions": false,
+            "ellipsoid": [
+                0.5,
+                1,
+                0.5
+            ],
+            "ellipsoidOffset": [
+                0,
+                0,
+                0
+            ],
+            "doNotSyncBoundingInfo": false,
+            "isBlocker": false,
+            "sideOrientation": 1,
+            "isUnIndexed": false,
+            "geometryUniqueId": 1795521652485,
+            "geometryId": "e65f3814-6fda-4cb6-8ccf-eadee3b63171",
+            "subMeshes": null,
+            "materialUniqueId": 1795521652486,
+            "materialId": "a7bc7910-c94e-4580-b87f-3583699e36b6",
+            "metadata": {
+                "scripts": [
+                    {
+                        "enabled": true,
+                        "key": "scripts/Scene2/VirusFloatController.ts",
+                        "_id": "c86d03a7-3fe1-4cb9-98dd-4e626d0ee1fb",
+                        "debugOnly": false
+                    }
+                ]
+            },
+            "instances": [
+                {
+                    "name": "Sphere002 (Instanced Mesh)",
+                    "id": "69cf1c1c-3bc7-4273-a4e8-88c058255736",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        118.07582996960544,
+                        125.17005036114654,
+                        0.0000011980781462536628
+                    ],
+                    "scaling": [
+                        0.2452756340436939,
+                        0.2452756340436909,
+                        0.2452756340436909
+                    ],
+                    "rotationQuaternion": [
+                        0.7071067966408673,
+                        0,
+                        0,
+                        0.7071067657322274
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene2/VirusFloatController.ts",
+                                "_id": "c86d03a7-3fe1-4cb9-98dd-4e626d0ee1fb",
+                                "debugOnly": false
+                            }
+                        ]
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795526427845,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Sphere002 (Instanced Mesh)",
+                    "id": "e10907fa-ac46-45e5-8d8b-942c0f815540",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        128.59067571732422,
+                        172.88723813479493,
+                        0.000003283864067564215
+                    ],
+                    "scaling": [
+                        0.2452756340436939,
+                        0.2452756340436909,
+                        0.2452756340436909
+                    ],
+                    "rotationQuaternion": [
+                        0.7071067966408673,
+                        0,
+                        0,
+                        0.7071067657322274
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene2/VirusFloatController.ts",
+                                "_id": "c86d03a7-3fe1-4cb9-98dd-4e626d0ee1fb",
+                                "debugOnly": false
+                            }
+                        ]
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795526438863,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Sphere002 (Instanced Mesh)",
+                    "id": "9151ba0f-1427-4f3b-ba3e-71df0e2416ee",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -186.89900489508906,
+                        125.17005036114654,
+                        0.0000011980781462536628
+                    ],
+                    "scaling": [
+                        0.3249079587137517,
+                        0.32490795871374806,
+                        0.32490795871374806
+                    ],
+                    "rotationQuaternion": [
+                        0.7071067966408675,
+                        0,
+                        0,
+                        0.7071067657322272
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene2/VirusFloatController.ts",
+                                "_id": "c86d03a7-3fe1-4cb9-98dd-4e626d0ee1fb",
+                                "debugOnly": false
+                            }
+                        ]
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795526439026,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Sphere002 (Instanced Mesh)",
+                    "id": "8c01d83d-db75-41ac-891b-8cc9f636eb91",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        99.27432876383321,
+                        57.867242358548566,
+                        116.72085052862995
+                    ],
+                    "scaling": [
+                        0.3249079587137517,
+                        0.32490795871374806,
+                        0.32490795871374806
+                    ],
+                    "rotationQuaternion": [
+                        0.7071067966408675,
+                        0,
+                        0,
+                        0.7071067657322272
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene2/VirusFloatController.ts",
+                                "_id": "c86d03a7-3fe1-4cb9-98dd-4e626d0ee1fb",
+                                "debugOnly": false
+                            }
+                        ]
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795526457090,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Sphere002 (Instanced Mesh)",
+                    "id": "20cdea4a-d419-4d9b-b914-61cd76c45f36",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        1.7710038910096273,
+                        57.867240872091315,
+                        150.72699908293518
+                    ],
+                    "scaling": [
+                        0.3824647960178314,
+                        0.38246479601782685,
+                        0.38246479601782685
+                    ],
+                    "rotationQuaternion": [
+                        0.707106796640868,
+                        0,
+                        0,
+                        0.7071067657322267
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene2/VirusFloatController.ts",
+                                "_id": "c86d03a7-3fe1-4cb9-98dd-4e626d0ee1fb",
+                                "debugOnly": false
+                            }
+                        ]
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795526506335,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Sphere002 (Instanced Mesh)",
+                    "id": "388a5d03-8bb4-4630-b991-f46a5f39e441",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        38.043776435851555,
+                        57.867246444874084,
+                        23.23668223273105
+                    ],
+                    "scaling": [
+                        0.24371654156667233,
+                        0.24371654156666914,
+                        0.24371654156666914
+                    ],
+                    "rotationQuaternion": [
+                        0.7071067966408683,
+                        0,
+                        0,
+                        0.7071067657322264
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene2/VirusFloatController.ts",
+                                "_id": "c86d03a7-3fe1-4cb9-98dd-4e626d0ee1fb",
+                                "debugOnly": false
+                            }
+                        ]
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795526515892,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Sphere002 (Instanced Mesh)",
+                    "id": "79638b76-7d46-4658-8da2-cb2170f18cd1",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        167.48697102560217,
+                        57.867246444874084,
+                        23.23668223273105
+                    ],
+                    "scaling": [
+                        0.24371654156667233,
+                        0.24371654156666891,
+                        0.24371654156666891
+                    ],
+                    "rotationQuaternion": [
+                        0.7071067966408713,
+                        0,
+                        0,
+                        0.7071067657322234
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene2/VirusFloatController.ts",
+                                "_id": "c86d03a7-3fe1-4cb9-98dd-4e626d0ee1fb",
+                                "debugOnly": false
+                            }
+                        ]
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795526527395,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Sphere002 (Instanced Mesh)",
+                    "id": "88bf82a2-efbf-4779-839d-c95634ea7873",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        167.48697102560217,
+                        237.20183124132816,
+                        23.236690071702913
+                    ],
+                    "scaling": [
+                        0.24371654156667233,
+                        0.24371654156666891,
+                        0.24371654156666891
+                    ],
+                    "rotationQuaternion": [
+                        0.7071067966408753,
+                        0,
+                        0,
+                        0.7071067657322194
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene2/VirusFloatController.ts",
+                                "_id": "c86d03a7-3fe1-4cb9-98dd-4e626d0ee1fb",
+                                "debugOnly": false
+                            }
+                        ]
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795526532877,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Sphere002 (Instanced Mesh)",
+                    "id": "8d6fac5a-af3e-457b-af94-1a830fa0fca6",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        211.0533404021586,
+                        154.5857084382257,
+                        -243.2010313059937
+                    ],
+                    "scaling": [
+                        0.10006018185298068,
+                        0.1000601818529792,
+                        0.1000601818529792
+                    ],
+                    "rotationQuaternion": [
+                        0.7071067966408818,
+                        0,
+                        0,
+                        0.7071067657322129
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene2/VirusFloatController.ts",
+                                "_id": "c86d03a7-3fe1-4cb9-98dd-4e626d0ee1fb",
+                                "debugOnly": false
+                            }
+                        ]
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795526536423,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Sphere002 (Instanced Mesh)",
+                    "id": "4b4c1893-730f-422c-bf5f-0cfa70650b73",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        135.03809266885594,
+                        154.58568502087203,
+                        292.524698738894
+                    ],
+                    "scaling": [
+                        0.5943514087854113,
+                        0.5943514087854015,
+                        0.5943514087854015
+                    ],
+                    "rotationQuaternion": [
+                        0.7071067966408825,
+                        0,
+                        0,
+                        0.7071067657322122
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene2/VirusFloatController.ts",
+                                "_id": "c86d03a7-3fe1-4cb9-98dd-4e626d0ee1fb",
+                                "debugOnly": false
+                            }
+                        ]
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795526546264,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Sphere002 (Instanced Mesh)",
+                    "id": "1f583618-bfd7-433c-886e-9f2d3104be58",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -33.770236830412586,
+                        265.3097443992139,
+                        292.5247035788044
+                    ],
+                    "scaling": [
+                        0.5943514087854113,
+                        0.5943514087854015,
+                        0.5943514087854015
+                    ],
+                    "rotationQuaternion": [
+                        0.7071067966408825,
+                        0,
+                        0,
+                        0.7071067657322122
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene2/VirusFloatController.ts",
+                                "_id": "c86d03a7-3fe1-4cb9-98dd-4e626d0ee1fb",
+                                "debugOnly": false
+                            }
+                        ]
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795526588844,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Sphere002 (Instanced Mesh)",
+                    "id": "858c2938-1404-41e5-a273-804b6088fa18",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -33.770236830412586,
+                        91.25857957306921,
+                        292.5246959707737
+                    ],
+                    "scaling": [
+                        0.41925288140126793,
+                        0.4192528814012604,
+                        0.4192528814012604
+                    ],
+                    "rotationQuaternion": [
+                        0.7071067966408826,
+                        0,
+                        0,
+                        0.7071067657322121
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene2/VirusFloatController.ts",
+                                "_id": "c86d03a7-3fe1-4cb9-98dd-4e626d0ee1fb",
+                                "debugOnly": false
+                            }
+                        ]
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795526593385,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Sphere002 (Instanced Mesh)",
+                    "id": "e5e17911-bdc0-4acb-a566-0d7cbeafd79e",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        38.043776435851555,
+                        268.052785617373,
+                        23.236691420239882
+                    ],
+                    "scaling": [
+                        0.24371654156667233,
+                        0.2437165415666689,
+                        0.2437165415666689
+                    ],
+                    "rotationQuaternion": [
+                        0.7071067966408706,
+                        0,
+                        0,
+                        0.7071067657322242
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene2/VirusFloatController.ts",
+                                "_id": "c86d03a7-3fe1-4cb9-98dd-4e626d0ee1fb",
+                                "debugOnly": false
+                            }
+                        ]
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795526612275,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Sphere002 (Instanced Mesh)",
+                    "id": "fc32ed66-d33c-4b10-838d-7cf58a66fe44",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        392.5033364187003,
+                        268.052785617373,
+                        23.236691420239882
+                    ],
+                    "scaling": [
+                        0.24371654156667233,
+                        0.24371654156666891,
+                        0.24371654156666891
+                    ],
+                    "rotationQuaternion": [
+                        0.7071067966408745,
+                        0,
+                        0,
+                        0.7071067657322202
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene2/VirusFloatController.ts",
+                                "_id": "c86d03a7-3fe1-4cb9-98dd-4e626d0ee1fb",
+                                "debugOnly": false
+                            }
+                        ]
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795526616745,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Sphere002 (Instanced Mesh)",
+                    "id": "b9226512-e952-431e-bc5b-29d2d961adbb",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        392.5033364187003,
+                        222.3821899709501,
+                        120.23618935881808
+                    ],
+                    "scaling": [
+                        0.6030080030178101,
+                        0.6030080030178009,
+                        0.6030080030178009
+                    ],
+                    "rotationQuaternion": [
+                        0.7071067966408771,
+                        0,
+                        0,
+                        0.7071067657322176
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene2/VirusFloatController.ts",
+                                "_id": "c86d03a7-3fe1-4cb9-98dd-4e626d0ee1fb",
+                                "debugOnly": false
+                            }
+                        ]
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795526620578,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Sphere002 (Instanced Mesh)",
+                    "id": "00c7730e-061d-44b5-8455-22634b6594eb",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        149.33056819480612,
+                        178.90262962988498,
+                        120.23618745826369
+                    ],
+                    "scaling": [
+                        0.6030080030178101,
+                        0.6030080030178009,
+                        0.6030080030178009
+                    ],
+                    "rotationQuaternion": [
+                        0.7071067966408771,
+                        0,
+                        0,
+                        0.7071067657322176
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene2/VirusFloatController.ts",
+                                "_id": "c86d03a7-3fe1-4cb9-98dd-4e626d0ee1fb",
+                                "debugOnly": false
+                            }
+                        ]
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795527910687,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Sphere002 (Instanced Mesh)",
+                    "id": "5c993b97-fb3f-4291-bd48-a41c48e41b09",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -204.76811262748038,
+                        178.90262962988498,
+                        120.23618745826369
+                    ],
+                    "scaling": [
+                        0.6030080030178101,
+                        0.6030080030178009,
+                        0.6030080030178009
+                    ],
+                    "rotationQuaternion": [
+                        0.7071067966408771,
+                        0,
+                        0,
+                        0.7071067657322176
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene2/VirusFloatController.ts",
+                                "_id": "c86d03a7-3fe1-4cb9-98dd-4e626d0ee1fb",
+                                "debugOnly": false
+                            }
+                        ]
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795527927288,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Sphere002 (Instanced Mesh)",
+                    "id": "37b6f00d-b542-4461-afa5-e293bf813175",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -204.76811262748038,
+                        31.24495292700646,
+                        381.84628602414693
+                    ],
+                    "scaling": [
+                        0.6030080030178101,
+                        0.6030080030178009,
+                        0.6030080030178009
+                    ],
+                    "rotationQuaternion": [
+                        0.7071067966408771,
+                        0,
+                        0,
+                        0.7071067657322176
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene2/VirusFloatController.ts",
+                                "_id": "c86d03a7-3fe1-4cb9-98dd-4e626d0ee1fb",
+                                "debugOnly": false
+                            }
+                        ]
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795527932023,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Sphere002 (Instanced Mesh)",
+                    "id": "19e8169b-c334-49f1-965a-65d7688af1f8",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -204.76811262748038,
+                        31.24496858529804,
+                        23.626797806842557
+                    ],
+                    "scaling": [
+                        0.33819008656235255,
+                        0.3381900865623474,
+                        0.3381900865623474
+                    ],
+                    "rotationQuaternion": [
+                        0.7071067966408772,
+                        0,
+                        0,
+                        0.7071067657322175
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene2/VirusFloatController.ts",
+                                "_id": "c86d03a7-3fe1-4cb9-98dd-4e626d0ee1fb",
+                                "debugOnly": false
+                            }
+                        ]
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795527937386,
+                    "billboardMode": 0
+                },
+                {
+                    "name": "Sphere002 (Instanced Mesh)",
+                    "id": "51b362a3-97c1-48fc-a533-891b9753ab95",
+                    "isEnabled": true,
+                    "isVisible": true,
+                    "isPickable": true,
+                    "checkCollisions": false,
+                    "position": [
+                        -204.76811262748038,
+                        31.244960770671103,
+                        202.40438898100626
+                    ],
+                    "scaling": [
+                        0.33819008656235255,
+                        0.3381900865623474,
+                        0.3381900865623474
+                    ],
+                    "rotationQuaternion": [
+                        0.7071067966408772,
+                        0,
+                        0,
+                        0.7071067657322175
+                    ],
+                    "metadata": {
+                        "scripts": [
+                            {
+                                "enabled": true,
+                                "key": "scripts/Scene2/VirusFloatController.ts",
+                                "_id": "c86d03a7-3fe1-4cb9-98dd-4e626d0ee1fb",
+                                "debugOnly": false
+                            }
+                        ]
+                    },
+                    "animations": [],
+                    "ranges": [],
+                    "uniqueId": 1795527943916,
+                    "billboardMode": 0
+                }
+            ],
+            "animations": [],
+            "ranges": [],
+            "layerMask": 268435455,
+            "alphaIndex": 1.7976931348623157e+308,
+            "hasVertexAlpha": false,
+            "overlayAlpha": 1,
+            "overlayColor": [
+                0,
+                0,
+                0
+            ],
+            "applyFog": true,
+            "delayLoadingFile": "assets/Scene/Chapter2.scene/geometries/e65f3814-6fda-4cb6-8ccf-eadee3b63171.babylonbinarymeshdata",
+            "boundingBoxMaximum": [
+                -144.8820037841797,
+                57.43870162963867,
+                57.433799743652344
+            ],
+            "boundingBoxMinimum": [
+                -261.1579895019531,
+                -56.94660186767578,
+                -59.61709976196289
+            ],
+            "_binaryInfo": {
+                "positionsAttrDesc": {
+                    "count": 92838,
+                    "stride": 3,
+                    "offset": 0,
+                    "dataType": 1
+                },
+                "normalsAttrDesc": {
+                    "count": 92838,
+                    "stride": 3,
+                    "offset": 371352,
+                    "dataType": 1
+                },
+                "uvsAttrDesc": {
+                    "count": 61892,
+                    "stride": 2,
+                    "offset": 742704,
+                    "dataType": 1
+                },
+                "indicesAttrDesc": {
+                    "count": 146304,
+                    "stride": 1,
+                    "offset": 990272,
+                    "dataType": 0
+                },
+                "subMeshesAttrDesc": {
+                    "count": 1,
+                    "stride": 5,
+                    "offset": 1575488,
+                    "dataType": 0
+                }
+            },
+            "positions": null,
+            "normals": null,
+            "uvs": null,
+            "hasUVs": true,
+            "indices": null
+        }
+    ],
+    "transformNodes": [],
+    "cameras": [],
+    "lights": [],
+    "materials": [
+        {
+            "tags": null,
+            "directIntensity": 1,
+            "emissiveIntensity": 1,
+            "environmentIntensity": 1,
+            "specularIntensity": 1,
+            "disableBumpMap": false,
+            "ambientTextureStrength": 1,
+            "ambientTextureImpactOnAnalyticalLights": 0,
+            "metallic": 0,
+            "roughness": 1,
+            "metallicF0Factor": 1,
+            "metallicReflectanceColor": [
+                1,
+                1,
+                1
+            ],
+            "useOnlyMetallicFromMetallicReflectanceTexture": false,
+            "ambient": [
+                0,
+                0,
+                0
+            ],
+            "albedo": [
+                1,
+                0,
+                0
+            ],
+            "baseWeight": 1,
+            "reflectivity": [
+                1,
+                0.513726,
+                0.513726
+            ],
+            "reflection": [
+                1,
+                1,
+                1
+            ],
+            "emissive": [
+                0,
+                0,
+                0
+            ],
+            "microSurface": 111.43,
+            "useLightmapAsShadowmap": false,
+            "useAlphaFromAlbedoTexture": false,
+            "forceAlphaTest": false,
+            "alphaCutOff": 0.4,
+            "useSpecularOverAlpha": true,
+            "useMicroSurfaceFromReflectivityMapAlpha": false,
+            "useRoughnessFromMetallicTextureAlpha": true,
+            "useRoughnessFromMetallicTextureGreen": false,
+            "useMetallnessFromMetallicTextureBlue": false,
+            "useAmbientOcclusionFromMetallicTextureRed": false,
+            "useAmbientInGrayScale": false,
+            "useAutoMicroSurfaceFromReflectivityMap": false,
+            "usePhysicalLightFalloff": true,
+            "useGLTFLightFalloff": false,
+            "useRadianceOverAlpha": true,
+            "useObjectSpaceNormalMap": false,
+            "useParallax": false,
+            "useParallaxOcclusion": false,
+            "parallaxScaleBias": 0.05,
+            "disableLighting": false,
+            "forceIrradianceInFragment": false,
+            "maxSimultaneousLights": 8,
+            "invertNormalMapX": false,
+            "invertNormalMapY": false,
+            "twoSidedLighting": false,
+            "useAlphaFresnel": false,
+            "useLinearAlphaFresnel": false,
+            "forceNormalForward": false,
+            "enableSpecularAntiAliasing": false,
+            "useHorizonOcclusion": true,
+            "useRadianceOcclusion": true,
+            "unlit": false,
+            "applyDecalMapAfterDetailMap": false,
+            "_imageProcessingConfiguration": {
+                "tags": null,
+                "colorCurves": {
+                    "tags": null,
+                    "_globalHue": 30,
+                    "_globalDensity": 0,
+                    "_globalSaturation": 0,
+                    "_globalExposure": 0,
+                    "_highlightsHue": 30,
+                    "_highlightsDensity": 0,
+                    "_highlightsSaturation": 0,
+                    "_highlightsExposure": 0,
+                    "_midtonesHue": 30,
+                    "_midtonesDensity": 0,
+                    "_midtonesSaturation": 0,
+                    "_midtonesExposure": 0
+                },
+                "_colorCurvesEnabled": false,
+                "_colorGradingEnabled": false,
+                "_colorGradingWithGreenDepth": true,
+                "_colorGradingBGR": true,
+                "_exposure": 1,
+                "_toneMappingEnabled": false,
+                "_toneMappingType": 0,
+                "_contrast": 1,
+                "_whiteBalanceEnabled": false,
+                "_temperature": 6500,
+                "_tint": 0,
+                "vignetteStretch": 0,
+                "vignetteCenterX": 0,
+                "vignetteCenterY": 0,
+                "vignetteWeight": 1.5,
+                "vignetteColor": [
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                "vignetteCameraFov": 0.5,
+                "_vignetteBlendMode": 0,
+                "_vignetteEnabled": false,
+                "_ditheringEnabled": false,
+                "_ditheringIntensity": 0.00392156862745098,
+                "_skipFinalColorClamp": false,
+                "_applyByPostProcess": false,
+                "_isEnabled": true,
+                "outputTextureWidth": 0,
+                "outputTextureHeight": 0
+            },
+            "pointsCloud": false,
+            "fillMode": 0,
+            "id": "a7bc7910-c94e-4580-b87f-3583699e36b6",
+            "name": "Material #25",
+            "checkReadyOnEveryCall": false,
+            "checkReadyOnlyOnce": false,
+            "state": "",
+            "alpha": 1,
+            "backFaceCulling": true,
+            "textureRepetitionMode": 0,
+            "textureRepetitionHexTilingParams": [
+                1,
+                0.6,
+                7,
+                0.5
+            ],
+            "cullBackFaces": true,
+            "_alphaMode": [
+                2
+            ],
+            "_needDepthPrePass": false,
+            "disableDepthWrite": false,
+            "disableColorWrite": false,
+            "forceDepthWrite": false,
+            "depthFunction": 0,
+            "separateCullingPass": false,
+            "fogEnabled": true,
+            "pointSize": 1,
+            "zOffset": 0,
+            "zOffsetUnits": 0,
+            "_isVertexOutputInvariant": false,
+            "stencil": {
+                "tags": null,
+                "func": 519,
+                "backFunc": 519,
+                "funcRef": 1,
+                "funcMask": 255,
+                "opStencilFail": 7680,
+                "opDepthFail": 7680,
+                "opStencilDepthPass": 7681,
+                "backOpStencilFail": 7680,
+                "backOpDepthFail": 7680,
+                "backOpStencilDepthPass": 7681,
+                "mask": 255,
+                "enabled": false
+            },
+            "uniqueId": 1795521652486,
+            "plugins": {
+                "PBRBRDFConfiguration": {
+                    "tags": null,
+                    "useEnergyConservation": true,
+                    "useSmithVisibilityHeightCorrelated": true,
+                    "useSphericalHarmonics": true,
+                    "useSpecularGlossinessInputEnergyConservation": true,
+                    "mixIblRadianceWithIrradiance": true,
+                    "useLegacySpecularEnergyConservation": true,
+                    "baseDiffuseModel": 0,
+                    "dielectricSpecularModel": 0,
+                    "conductorSpecularModel": 0,
+                    "name": "PBRBRDF",
+                    "priority": 90,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                },
+                "PBRClearCoatConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "indexOfRefraction": 1.5,
+                    "useRoughnessFromMainTexture": true,
+                    "remapF0OnInterfaceChange": true,
+                    "isTintEnabled": false,
+                    "intensity": 1,
+                    "roughness": 0,
+                    "tintColor": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "tintColorAtDistance": 1,
+                    "tintThickness": 1,
+                    "name": "PBRClearCoat",
+                    "priority": 100,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                },
+                "PBRIridescenceConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "intensity": 1,
+                    "minimumThickness": 100,
+                    "maximumThickness": 400,
+                    "indexOfRefraction": 1.3,
+                    "name": "PBRIridescence",
+                    "priority": 110,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                },
+                "PBRAnisotropicConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "legacy": false,
+                    "intensity": 1,
+                    "direction": [
+                        1,
+                        0
+                    ],
+                    "name": "PBRAnisotropic",
+                    "priority": 110,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                },
+                "PBRSheenConfiguration": {
+                    "tags": null,
+                    "isEnabled": false,
+                    "linkSheenWithAlbedo": false,
+                    "useRoughnessFromMainTexture": true,
+                    "albedoScaling": false,
+                    "intensity": 1,
+                    "color": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "name": "Sheen",
+                    "priority": 120,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                },
+                "PBRSubSurfaceConfiguration": {
+                    "tags": null,
+                    "isRefractionEnabled": false,
+                    "isTranslucencyEnabled": false,
+                    "isDispersionEnabled": false,
+                    "isScatteringEnabled": false,
+                    "useAlbedoToTintRefraction": false,
+                    "useAlbedoToTintTranslucency": false,
+                    "indexOfRefraction": 1.5,
+                    "invertRefractionY": false,
+                    "linkRefractionWithTransparency": false,
+                    "useMaskFromThicknessTexture": false,
+                    "useGltfStyleTextures": true,
+                    "_scatteringDiffusionProfileIndex": 0,
+                    "refractionIntensity": 1,
+                    "translucencyIntensity": 1,
+                    "_volumeIndexOfRefraction": -1,
+                    "minimumThickness": 0,
+                    "maximumThickness": 1,
+                    "useThicknessAsDepth": false,
+                    "tintColor": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "tintColorAtDistance": 1,
+                    "dispersion": 0,
+                    "diffusionDistance": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "applyAlbedoAfterSubSurface": false,
+                    "legacyTranslucency": false,
+                    "name": "PBRSubSurface",
+                    "priority": 130,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": true
+                },
+                "DetailMapConfiguration": {
+                    "tags": null,
+                    "normalBlendMethod": 0,
+                    "isEnabled": false,
+                    "diffuseBlendLevel": 1,
+                    "roughnessBlendLevel": 1,
+                    "bumpLevel": 1,
+                    "name": "DetailMap",
+                    "priority": 140,
+                    "resolveIncludes": false,
+                    "registerForExtraEvents": false
+                }
+            },
+            "customType": "BABYLON.PBRMaterial"
+        }
+    ],
+    "geometries": {
+        "boxes": [],
+        "spheres": [],
+        "cylinders": [],
+        "toruses": [],
+        "grounds": [],
+        "planes": [],
+        "torusKnots": [],
+        "vertexData": []
+    },
+    "metadata": {
+        "scripts": [
+            {
+                "enabled": true,
+                "key": "scripts/Scene2/VirusFloatController.ts",
+                "_id": "c86d03a7-3fe1-4cb9-98dd-4e626d0ee1fb",
+                "debugOnly": false
+            }
+        ]
+    },
+    "basePoseMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -4.371140005510195e-8,
+        -0.9999999999999981,
+        0,
+        0,
+        0.9999999999999981,
+        -4.371140005510195e-8,
+        0,
+        -203.06799999999998,
+        0.000004273279999999991,
+        -1.8679105162746607e-13,
+        1
+    ]
+}
